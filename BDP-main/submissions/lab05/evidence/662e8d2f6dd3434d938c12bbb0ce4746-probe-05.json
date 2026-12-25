@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "05",
+    "run_id": "662e8d2f6dd3434d938c12bbb0ce4746",
+    "captured_at": "2026-10-14T11:40:04.264191+00:00",
+    "stage": "probe-05"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from coursekit.intelligence import search; q='缓存键应包含哪些信息？'; print([(h['doc_id'],round(h['score'],5)) for h in search(q,method='tfidf')])"
+  ],
+  "exit_code": 0,
+  "stdout": "[('cache', 0.33291), ('upload', 0.1517), ('access', 0.0)]\n",
+  "stderr": ""
+}

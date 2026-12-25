@@ -1,0 +1,87 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "03",
+    "run_id": "6df8b47bc7d34e4cb90004eae81b98d3",
+    "captured_at": "2026-10-14T09:15:11.014109+00:00",
+    "stage": "verify"
+  },
+  "result": {
+    "workers": 2,
+    "partitions": 8,
+    "worker_pids": {
+      "tcp://127.0.0.1:5534": 10136,
+      "tcp://127.0.0.1:5538": 31816
+    },
+    "scheduler_workers": 2,
+    "task_count": 115,
+    "partition_rows_after_shuffle": [
+      2023,
+      0,
+      14008,
+      3969,
+      0,
+      0,
+      0,
+      0
+    ],
+    "matches_duckdb": true,
+    "duckdb_seconds": 0.03339129999949364,
+    "startup_seconds": 1.8695476000029885,
+    "compute_seconds": 3.131280500001594,
+    "total_seconds": 6.449744000001374,
+    "silver_sha256": "516b3d78aab91c1487d9a24979eaef514c5acb7309d0d82a6688a762836634dc",
+    "aggregate": [
+      {
+        "service": "assistant",
+        "requests": 14008,
+        "input_tokens": 12631850,
+        "output_tokens": 4310029,
+        "latency_ms_sum": 28448309
+      },
+      {
+        "service": "batch",
+        "requests": 2023,
+        "input_tokens": 1816567,
+        "output_tokens": 616515,
+        "latency_ms_sum": 4079006
+      },
+      {
+        "service": "search",
+        "requests": 3969,
+        "input_tokens": 3567223,
+        "output_tokens": 1219318,
+        "latency_ms_sum": 8137035
+      }
+    ],
+    "timing_note": "total includes separate partition diagnostics; do not claim linear speedup"
+  },
+  "artifacts": [
+    {
+      "file": "outputs/lab03/benchmark-w2-p8.json",
+      "sha256": "14c6ae700c83aa21900bde274dff13ffffdeb3be2b00071df535068999edc3f9",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "03",
+        "run_id": "6df8b47bc7d34e4cb90004eae81b98d3",
+        "captured_at": "2026-10-14T09:15:11.014109+00:00",
+        "stage": "benchmark-w2-p8"
+      }
+    },
+    {
+      "file": "outputs/lab03/benchmark.json",
+      "sha256": "0cb349b9dae6e53a112337067f2b3ffba2cab275f19ed75d10a6fe76d5817069",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "03",
+        "run_id": "6df8b47bc7d34e4cb90004eae81b98d3",
+        "captured_at": "2026-10-14T09:15:11.014109+00:00",
+        "stage": "benchmark"
+      }
+    }
+  ]
+}

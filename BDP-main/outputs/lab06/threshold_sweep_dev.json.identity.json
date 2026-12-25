@@ -1,0 +1,12 @@
+{
+  "file": "outputs/lab06/threshold_sweep_dev.json",
+  "sha256": "7225e6d73d1efe917ddac6f1d864126e58ecb3b0647c26ed5b3390346b587de6",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "06",
+    "run_id": "a7521847ac034f318c4eece76d617d37",
+    "captured_at": "2026-10-14T14:43:44.564883+00:00",
+    "stage": "probe-block-02"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "05",
+    "run_id": "305ffff9c8f146a8989299a551e9bc2c",
+    "captured_at": "2026-10-14T11:43:38.782415+00:00",
+    "stage": "final"
+  },
+  "result": {
+    "identity_note": "本人学号仅用于证据关联；每张评分截图必须带学号，不能替代原创性验收。"
+  },
+  "artifacts": []
+}

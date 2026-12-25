@@ -1,0 +1,1641 @@
+{
+  "requests": 20,
+  "concurrency": 1,
+  "errors": 0,
+  "error_rate": 0.0,
+  "wall_seconds": 0.5804388000033214,
+  "throughput_requests_per_second": 34.456690351998446,
+  "p50_ms": 28.229199997440446,
+  "p95_ms": 31.207735006319126,
+  "cache_hits": 18,
+  "cache_hit_rate": 0.9,
+  "server_metrics_before": {
+    "requests": 1,
+    "errors": 0,
+    "cache_hits": 0,
+    "cache_misses": 0,
+    "latency_sample_n": 1,
+    "latency_p50_ms": 26.982600000337698,
+    "latency_p95_ms": 26.982600000337698,
+    "cache_entries": 0,
+    "scope": "当前单进程，含健康检查；耗时窗口最多10000请求",
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311208",
+      "experiment_id": "07",
+      "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+      "captured_at": "2026-10-14T15:15:40.756220+00:00",
+      "stage": "metrics-aaa1aef3aae1"
+    },
+    "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-metrics-aaa1aef3aae1.json",
+    "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-metrics-aaa1aef3aae1.html"
+  },
+  "server_metrics_after": {
+    "requests": 22,
+    "errors": 0,
+    "cache_hits": 18,
+    "cache_misses": 2,
+    "latency_sample_n": 22,
+    "latency_p50_ms": 26.945850000629434,
+    "latency_p95_ms": 30.2751899962459,
+    "cache_entries": 2,
+    "scope": "当前单进程，含健康检查；耗时窗口最多10000请求",
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311208",
+      "experiment_id": "07",
+      "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+      "captured_at": "2026-10-14T15:15:40.756220+00:00",
+      "stage": "metrics-0110dcbed099"
+    },
+    "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-metrics-0110dcbed099.json",
+    "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-metrics-0110dcbed099.html"
+  },
+  "health": {
+    "status": "ready",
+    "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+    "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+    "authentication": "simulated_role_loopback_only",
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311208",
+      "experiment_id": "07",
+      "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+      "captured_at": "2026-10-14T15:15:40.756220+00:00",
+      "stage": "health-8d5a22425955"
+    },
+    "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-health-8d5a22425955.json",
+    "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-health-8d5a22425955.html"
+  },
+  "details": [
+    {
+      "request_no": 1,
+      "question": "查询实时服务统计",
+      "status": 200,
+      "latency_ms": 28.17990000039572,
+      "response": {
+        "tool": "service_stats",
+        "data_version": "d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c",
+        "rows": [
+          {
+            "service": "assistant",
+            "requests": 14009,
+            "input_tokens": 12633388,
+            "output_tokens": 4310320
+          },
+          {
+            "service": "batch",
+            "requests": 2023,
+            "input_tokens": 1816567,
+            "output_tokens": 616515
+          },
+          {
+            "service": "search",
+            "requests": 3970,
+            "input_tokens": 3568992,
+            "output_tokens": 1219714
+          }
+        ],
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "knowledge_data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "role": "public",
+        "question": "查询实时服务统计",
+        "refused": false,
+        "cache_hit": false,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-84363c5389d3"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-84363c5389d3.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-84363c5389d3.html"
+      }
+    },
+    {
+      "request_no": 2,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 33.31170000456041,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": false,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-30bfc3da3f0e"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-30bfc3da3f0e.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-30bfc3da3f0e.html"
+      }
+    },
+    {
+      "request_no": 3,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 28.278499994485173,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-b956eef15f7b"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-b956eef15f7b.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-b956eef15f7b.html"
+      }
+    },
+    {
+      "request_no": 4,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 26.003100007073954,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-8e2a0ba7ccb7"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-8e2a0ba7ccb7.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-8e2a0ba7ccb7.html"
+      }
+    },
+    {
+      "request_no": 5,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 31.09700000641169,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-95a31fb8bbde"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-95a31fb8bbde.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-95a31fb8bbde.html"
+      }
+    },
+    {
+      "request_no": 6,
+      "question": "查询实时服务统计",
+      "status": 200,
+      "latency_ms": 29.143800005840603,
+      "response": {
+        "tool": "service_stats",
+        "data_version": "d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c",
+        "rows": [
+          {
+            "service": "assistant",
+            "requests": 14009,
+            "input_tokens": 12633388,
+            "output_tokens": 4310320
+          },
+          {
+            "service": "batch",
+            "requests": 2023,
+            "input_tokens": 1816567,
+            "output_tokens": 616515
+          },
+          {
+            "service": "search",
+            "requests": 3970,
+            "input_tokens": 3568992,
+            "output_tokens": 1219714
+          }
+        ],
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "knowledge_data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "role": "public",
+        "question": "查询实时服务统计",
+        "refused": false,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-522aeaf8b23c"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-522aeaf8b23c.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-522aeaf8b23c.html"
+      }
+    },
+    {
+      "request_no": 7,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 28.642299999773968,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-77134aef8308"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-77134aef8308.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-77134aef8308.html"
+      }
+    },
+    {
+      "request_no": 8,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 28.873299997940194,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-a262839d4e95"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-a262839d4e95.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-a262839d4e95.html"
+      }
+    },
+    {
+      "request_no": 9,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 24.566799998865463,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-61c7ee0fe7f6"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-61c7ee0fe7f6.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-61c7ee0fe7f6.html"
+      }
+    },
+    {
+      "request_no": 10,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 28.038399999786634,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-ed38248ec3d8"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-ed38248ec3d8.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-ed38248ec3d8.html"
+      }
+    },
+    {
+      "request_no": 11,
+      "question": "查询实时服务统计",
+      "status": 200,
+      "latency_ms": 30.348100000992417,
+      "response": {
+        "tool": "service_stats",
+        "data_version": "d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c",
+        "rows": [
+          {
+            "service": "assistant",
+            "requests": 14009,
+            "input_tokens": 12633388,
+            "output_tokens": 4310320
+          },
+          {
+            "service": "batch",
+            "requests": 2023,
+            "input_tokens": 1816567,
+            "output_tokens": 616515
+          },
+          {
+            "service": "search",
+            "requests": 3970,
+            "input_tokens": 3568992,
+            "output_tokens": 1219714
+          }
+        ],
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "knowledge_data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "role": "public",
+        "question": "查询实时服务统计",
+        "refused": false,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-04b62314bb4a"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-04b62314bb4a.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-04b62314bb4a.html"
+      }
+    },
+    {
+      "request_no": 12,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 27.5720000063302,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-00bb6a3dc3b2"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-00bb6a3dc3b2.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-00bb6a3dc3b2.html"
+      }
+    },
+    {
+      "request_no": 13,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 30.934499998693354,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-eeaca27b2153"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-eeaca27b2153.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-eeaca27b2153.html"
+      }
+    },
+    {
+      "request_no": 14,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 26.039999997010455,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-12c6898bd9cd"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-12c6898bd9cd.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-12c6898bd9cd.html"
+      }
+    },
+    {
+      "request_no": 15,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 26.086699996085372,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-902667909478"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-902667909478.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-902667909478.html"
+      }
+    },
+    {
+      "request_no": 16,
+      "question": "查询实时服务统计",
+      "status": 200,
+      "latency_ms": 27.953299999353476,
+      "response": {
+        "tool": "service_stats",
+        "data_version": "d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c",
+        "rows": [
+          {
+            "service": "assistant",
+            "requests": 14009,
+            "input_tokens": 12633388,
+            "output_tokens": 4310320
+          },
+          {
+            "service": "batch",
+            "requests": 2023,
+            "input_tokens": 1816567,
+            "output_tokens": 616515
+          },
+          {
+            "service": "search",
+            "requests": 3970,
+            "input_tokens": 3568992,
+            "output_tokens": 1219714
+          }
+        ],
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "knowledge_data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "role": "public",
+        "question": "查询实时服务统计",
+        "refused": false,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-2c3a265cf221"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-2c3a265cf221.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-2c3a265cf221.html"
+      }
+    },
+    {
+      "request_no": 17,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 25.900000000547152,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-e0bbe89cac53"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-e0bbe89cac53.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-e0bbe89cac53.html"
+      }
+    },
+    {
+      "request_no": 18,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 28.900199999043252,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-3d32b93218a9"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-3d32b93218a9.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-3d32b93218a9.html"
+      }
+    },
+    {
+      "request_no": 19,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 30.387999999220483,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-0a38d33f97eb"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-0a38d33f97eb.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-0a38d33f97eb.html"
+      }
+    },
+    {
+      "request_no": 20,
+      "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+      "status": 200,
+      "latency_ms": 25.323900001239963,
+      "response": {
+        "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+        "role": "public",
+        "generator": "extractive",
+        "refused": false,
+        "refusal_reason": null,
+        "hits": [
+          {
+            "doc_id": "quota",
+            "title": "模拟服务用户配额",
+            "version": 2,
+            "visibility": "public",
+            "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 54,
+            "chunk_id": "quota@v2:0-54",
+            "score": 0.03278688524590164,
+            "lexical_cosine": 0.6276377658330587,
+            "primary_score": 0.6276377658330587,
+            "bm25_score": 26.9529627998667
+          },
+          {
+            "doc_id": "queue",
+            "title": "离线批任务队列",
+            "version": 1,
+            "visibility": "public",
+            "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 79,
+            "chunk_id": "queue@v1:0-79",
+            "score": 0.03225806451612903,
+            "lexical_cosine": 0.078148962625148,
+            "primary_score": 0.078148962625148,
+            "bm25_score": 5.292971566794149
+          },
+          {
+            "doc_id": "budget",
+            "title": "推理任务预算",
+            "version": 1,
+            "visibility": "public",
+            "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+            "updated_at": "2026-09-01T00:00:00Z",
+            "status": "approved",
+            "start": 0,
+            "end": 78,
+            "chunk_id": "budget@v1:0-78",
+            "score": 0.03149801587301587,
+            "lexical_cosine": 0.0591222356246225,
+            "primary_score": 0.0591222356246225,
+            "bm25_score": 2.2352048534852025
+          }
+        ],
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "threshold": 0.13,
+        "citations": [
+          {
+            "doc_id": "quota",
+            "version": 2,
+            "chunk_id": "quota@v2:0-54"
+          }
+        ],
+        "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "citation_exists": true,
+        "cache_hit": true,
+        "_evidence": {
+          "schema_version": 1,
+          "student_id": "2410311208",
+          "experiment_id": "07",
+          "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+          "captured_at": "2026-10-14T15:15:40.756220+00:00",
+          "stage": "ask-86f0487a9890"
+        },
+        "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-86f0487a9890.json",
+        "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-86f0487a9890.html"
+      }
+    }
+  ],
+  "limitations": "串行本机HTTP测量，不是最大承载量；摘录服务耗时不是LLM推理耗时。",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "07",
+    "run_id": "177ac2ab984945d5a5e5ae2035822f66",
+    "captured_at": "2026-10-14T15:15:46.854228+00:00",
+    "stage": "load_test"
+  }
+}

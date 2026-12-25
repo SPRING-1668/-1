@@ -1,0 +1,12 @@
+{
+  "file": "outputs/lab03/student-latency-2000.json",
+  "sha256": "1010a46e9427854020a521630fb57b78b6c5fab441a0b9b936d90d46a8ff2a8c",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "03",
+    "run_id": "3efd37e562444b4bae85c2fff643066a",
+    "captured_at": "2026-10-14T09:17:34.160194+00:00",
+    "stage": "student_latency"
+  }
+}

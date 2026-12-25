@@ -1,0 +1,18 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "03",
+    "run_id": "c272ec929c8b43009686468b8471fb91",
+    "captured_at": "2026-10-14T09:15:33.117453+00:00",
+    "stage": "failed-lab03"
+  },
+  "result": {
+    "passed": false,
+    "error": "ValueError: Teaching limits: 1-4 workers, 1-64 partitions."
+  },
+  "artifacts": [],
+  "stderr": "Traceback (most recent call last):\n  File \"E:\\Desktop\\云计算课程\\BDP-main\\coursekit\\__main__.py\", line 64, in main\n    getattr(pipeline, name)(**kwargs)\n  File \"E:\\Desktop\\云计算课程\\BDP-main\\coursekit\\pipeline.py\", line 199, in lab03\n    raise ValueError('Teaching limits: 1-4 workers, 1-64 partitions.')\nValueError: Teaching limits: 1-4 workers, 1-64 partitions.\n",
+  "exit_code": 1
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "03",
+    "run_id": "e3ecc365092241838cb020c81cd0a3c5",
+    "captured_at": "2026-10-14T09:17:57.614497+00:00",
+    "stage": "student_latency"
+  },
+  "result": null,
+  "artifacts": [
+    {
+      "file": "outputs/lab03/student-latency-1000.json",
+      "sha256": "1e16eed93665fe0794b4e7e4f5f4604f67e4b0d3c1914da7cb7f0fe5a22e1438",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "03",
+        "run_id": "e3ecc365092241838cb020c81cd0a3c5",
+        "captured_at": "2026-10-14T09:17:57.614497+00:00",
+        "stage": "student_latency"
+      }
+    }
+  ],
+  "exit_code": 0,
+  "stdout": "{\n  \"slow_ms\": 1000,\n  \"worker_pids\": {\n    \"tcp://127.0.0.1:8639\": 25060,\n    \"tcp://127.0.0.1:8642\": 3312\n  },\n  \"matches_sql\": true,\n  \"aggregate\": [\n    {\n      \"service\": \"assistant\",\n      \"requests\": 14008,\n      \"latency_ms_sum\": 28448309,\n      \"slow_requests\": 10589,\n      \"errors\": 543,\n      \"mean_latency_ms\": 2030.8615790976585,\n      \"slow_rate\": 0.7559251856082239,\n      \"error_rate\": 0.03876356367789834\n    },\n    {\n      \"service\": \"batch\",\n      \"requests\": 2023,\n      \"latency_ms_sum\": 4079006,\n      \"slow_requests\": 1519,\n      \"errors\": 78,\n      \"mean_latency_ms\": 2016.3153732081068,\n      \"slow_rate\": 0.7508650519031141,\n      \"error_rate\": 0.03855659911023233\n    },\n    {\n      \"service\": \"search\",\n      \"requests\": 3969,\n      \"latency_ms_sum\": 8137035,\n      \"slow_requests\": 3043,\n      \"errors\": 179,\n      \"mean_latency_ms\": 2050.1473922902496,\n      \"slow_rate\": 0.7666918619299572,\n      \"error_rate\": 0.04509952128999748\n    }\n  ],\n  \"_evidence\": {\n    \"schema_version\": 1,\n    \"student_id\": \"2410311208\",\n    \"experiment_id\": \"03\",\n    \"run_id\": \"e3ecc365092241838cb020c81cd0a3c5\",\n    \"captured_at\": \"2026-10-14T09:17:57.614497+00:00\",\n    \"stage\": \"student-latency-1000\"\n  }\n}\n",
+  "stderr": ""
+}

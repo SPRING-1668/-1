@@ -1,0 +1,26 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "99",
+    "run_id": "0217efa9b9514a9796d2d1bef1dd83c8",
+    "captured_at": "2026-12-23T14:02:26.535572+00:00",
+    "stage": "recovery"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    "e:\\Desktop\\云计算课程\\BDP-main\\.venv\\Scripts\\python.exe",
+    ".\\usage-dashboard\\src\\recovery.py",
+    "--replay",
+    ".\\usage-dashboard\\work\\logs\\replay.jsonl",
+    "--work",
+    ".\\usage-dashboard\\work",
+    "--out",
+    ".\\usage-dashboard\\work\\recovery.json"
+  ],
+  "exit_code": 0,
+  "stdout": "== 1. 基准库：完整消费一次 ==\n{\n  \"log\": \"usage-dashboard\\\\work\\\\logs\\\\replay.jsonl\",\n  \"db\": \"usage-dashboard\\\\work\\\\recovery-clean.db\",\n  \"mode\": \"dedup\",\n  \"rows_read\": 20100,\n  \"rows_inserted\": 20000,\n  \"duplicates_ignored\": 100,\n  \"duplicates_ignored_total\": 100,\n  \"checkpoint_bytes\": 2839807,\n  \"log_bytes\": 2839807\n}\n\n== 2. 故障注入：第 8000 条中断 ==\n退出码 1（预期 1），已提交 7895 行，checkpoint 1115342 字节\n\n== 3. 原地续跑 ==\n{\n  \"log\": \"usage-dashboard\\\\work\\\\logs\\\\replay.jsonl\",\n  \"db\": \"usage-dashboard\\\\work\\\\recovery-crash.db\",\n  \"mode\": \"dedup\",\n  \"rows_read\": 12205,\n  \"rows_inserted\": 12105,\n  \"duplicates_ignored\": 100,\n  \"duplicates_ignored_total\": 100,\n  \"checkpoint_bytes\": 2839807,\n  \"log_bytes\": 2839807\n}\n\n== 4. 重复重放：100 条重发事件单独再喂一遍 ==\n{\n  \"log\": \"usage-dashboard\\\\work\\\\duplicates.jsonl\",\n  \"db\": \"usage-dashboard\\\\work\\\\recovery-crash.db\",\n  \"mode\": \"dedup\",\n  \"rows_read\": 100,\n  \"rows_inserted\": 0,\n  \"duplicates_ignored\": 100,\n  \"duplicates_ignored_total\": 200,\n  \"checkpoint_bytes\": 14220,\n  \"log_bytes\": 14220\n}\n\n== 结论 ==\n  [PASS] 中断后事务已回滚（行数少于 8000 且等于整批提交量）\n  [PASS] 中断时 checkpoint 未越过已提交位置\n  [PASS] 续跑后行数与基准库一致\n  [PASS] 续跑后各服务用量与基准库一致\n  [PASS] 重放事件一条未新增\n  [PASS] 重放事件全部记为忽略\n  [PASS] 重放后 checkpoint 前进到文件末尾\n",
+  "stderr": "FAILED after 8360 rows: 注入故障：处理到第 8360 条时中断，本批不提交\n"
+}

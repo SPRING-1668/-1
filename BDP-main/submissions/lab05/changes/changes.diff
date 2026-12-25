@@ -1,0 +1,26 @@
+﻿git : warning: in the working copy of '.\submissions\lab05\changes\intelligence_before.py', L
+F will be replaced by CRLF the next time Git touches it
+所在位置 行:1 字符: 837
++ ... py" -Force; git diff --no-index -- ".\submissions\lab05\changes\intel ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: in the... Git touches it:String) [], R 
+   emoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+warning: in the working copy of '.\submissions\lab05\changes\intelligence_final.py', LF will 
+be replaced by CRLF the next time Git touches it
+diff --git "a/.\\submissions\\lab05\\changes\\intelligence_before.py" "b/.\\submissions\\lab05\\changes\\intelligence_final.py"
+index 97bec1b..4ae8ffe 100644
+--- "a/.\\submissions\\lab05\\changes\\intelligence_before.py"
++++ "b/.\\submissions\\lab05\\changes\\intelligence_final.py"
+@@ -263,7 +263,9 @@ def search(question: str, role: str = "public", k: int = DEFAULT_K, method: str
+         raise ValueError("Unknown retrieval method")
+     index = load_index() if index is None else index
+     # Filter BEFORE ranking, so private hits cannot occupy public top-k or reach the generator.
+-    allowed = [i for i, c in enumerate(index["chunks"]) if role == "internal" or c["visibility"] == "public"]
++    allowed = [i for i, c in enumerate(index["chunks"])
++               if c["visibility"] in {"public", "internal"}
++               and (role == "internal" or c["visibility"] == "public")]
+     if not allowed:
+         return []
+     query_counts = Counter(terms(question))

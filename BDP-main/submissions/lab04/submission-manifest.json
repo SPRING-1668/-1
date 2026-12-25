@@ -1,0 +1,175 @@
+{
+  "kind": "coursekit.submission",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "04",
+    "run_id": "dbd03ef51e054636b0e78b01ca50a793",
+    "captured_at": "2026-12-23T13:39:43.106029+00:00",
+    "stage": "submission"
+  },
+  "report": {
+    "file": "report.md",
+    "sha256": "25c40acee8aae0dccbe68c85fb7610474fad67255b20802bf0fda92f950791b5"
+  },
+  "files": [
+    {
+      "file": "evidence/504f5a5095174c8d9723e8276e6dd777-final.html",
+      "sha256": "bf644d699d378b402295bf3d56159ac8077f3b6b3d87c20aa7e3e21050b3fdd4"
+    },
+    {
+      "file": "evidence/504f5a5095174c8d9723e8276e6dd777-final.json",
+      "sha256": "a28241b388e887ead0a0cbc6f44b71bf75e2b4330eea2bf7b1b6265e68a01863"
+    },
+    {
+      "file": "evidence/9774b4b7414849cb98e0634e186e8c53-verify.html",
+      "sha256": "abc48b8cdc542ce2ef304ecaeff753241ea2b1df687a16e29ce25ade1bcb755f"
+    },
+    {
+      "file": "evidence/9774b4b7414849cb98e0634e186e8c53-verify.json",
+      "sha256": "9edf1f8bb5030590c15714a143626e269d9728ea8c130be8f5003cd9238dc0a9"
+    },
+    {
+      "file": "evidence/b4c844886d054e968d6599ee63dab23d-start.html",
+      "sha256": "21dcd74986b90e165b50b03e7cc873d7f9772dd9c58dcf862af72fe5e530cb92"
+    },
+    {
+      "file": "evidence/b4c844886d054e968d6599ee63dab23d-start.json",
+      "sha256": "a340500cc3f030f1abdc3871a9db83c675e5e04cba128fd5aceefc0e1ffff843"
+    },
+    {
+      "file": "evidence/ba691e7414d447f9868b0cdaa2d78ac7-inspect_state.html",
+      "sha256": "a1c9b077279773626a0bf83ccb79e1e2e7e1fe17164424306f3a60975c21f05f"
+    },
+    {
+      "file": "evidence/ba691e7414d447f9868b0cdaa2d78ac7-inspect_state.json",
+      "sha256": "f77cf2aa0da2637034f696e00eeb86940d6d272667c3413f01993c2d8a09575a"
+    },
+    {
+      "file": "evidence/c3f75ebdedb9433db2c63af6091b9891-student_atomicity.html",
+      "sha256": "896267fbabf9d5b106cc714eacdfdbd3b93d6b6853c25b84aa100e9573718b8d"
+    },
+    {
+      "file": "evidence/c3f75ebdedb9433db2c63af6091b9891-student_atomicity.json",
+      "sha256": "8fb76803ca9a128ec90622b19017ba7a4f0d6abc3cb0f7cb6a9008d900c7cd4c"
+    },
+    {
+      "file": "evidence/f931279110634374a2f96f978ded1451-student_atomicity.html",
+      "sha256": "1f577c15bb3f5bff6709703f7d6dcb598063fe199235e87c2d3d23b64b6cf87e"
+    },
+    {
+      "file": "evidence/f931279110634374a2f96f978ded1451-student_atomicity.json",
+      "sha256": "8bf0ab95b63bd964ff00d03e105051e636a9eb556d99b9e38ed6e0055824fc9e"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 190429.png",
+      "sha256": "e98d7d29ae9ee19f0f89cce48294bd46559c97cd1570e188358e41daee01c13f"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 190436.png",
+      "sha256": "6bc9e2f85d601b5ddb8316ad2bdd5d630bebc94931561061bde0322540105877"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 190441.png",
+      "sha256": "41b5952a7b1550ae46df97264d839e09ad0faf787488da43f33570944a20ba51"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 190452.png",
+      "sha256": "6e4c3f150cacba95437b22bca1bc4e48a91c19e05b3f40b2b4f782eb476299e2"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 190501.png",
+      "sha256": "04f3892226c7ef3a59c55cb2c040ac69b2fc2897e75a49397bbb73eb1bed25d0"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 190505.png",
+      "sha256": "71d298413013220e3cfa61103a0ea92828a975333636e39eba19adcfdcaa3faf"
+    },
+    {
+      "file": "report.md",
+      "sha256": "25c40acee8aae0dccbe68c85fb7610474fad67255b20802bf0fda92f950791b5"
+    },
+    {
+      "file": "student_atomicity.py",
+      "sha256": "12257afcb401b415a2dd3da544198e7beb5561d1d9327280d28e8ae2e2848f79"
+    }
+  ],
+  "runs": [
+    {
+      "file": "evidence/9774b4b7414849cb98e0634e186e8c53-verify.json",
+      "sha256": "9edf1f8bb5030590c15714a143626e269d9728ea8c130be8f5003cd9238dc0a9",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "04",
+        "run_id": "9774b4b7414849cb98e0634e186e8c53",
+        "captured_at": "2026-10-14T09:35:53.277491+00:00",
+        "stage": "verify"
+      }
+    },
+    {
+      "file": "evidence/ba691e7414d447f9868b0cdaa2d78ac7-inspect_state.json",
+      "sha256": "f77cf2aa0da2637034f696e00eeb86940d6d272667c3413f01993c2d8a09575a",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "04",
+        "run_id": "ba691e7414d447f9868b0cdaa2d78ac7",
+        "captured_at": "2026-10-14T09:36:05.820405+00:00",
+        "stage": "inspect_state"
+      }
+    },
+    {
+      "file": "evidence/c3f75ebdedb9433db2c63af6091b9891-student_atomicity.json",
+      "sha256": "8fb76803ca9a128ec90622b19017ba7a4f0d6abc3cb0f7cb6a9008d900c7cd4c",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "04",
+        "run_id": "c3f75ebdedb9433db2c63af6091b9891",
+        "captured_at": "2026-10-14T09:36:28.166185+00:00",
+        "stage": "student_atomicity"
+      }
+    },
+    {
+      "file": "evidence/f931279110634374a2f96f978ded1451-student_atomicity.json",
+      "sha256": "8bf0ab95b63bd964ff00d03e105051e636a9eb556d99b9e38ed6e0055824fc9e",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "04",
+        "run_id": "f931279110634374a2f96f978ded1451",
+        "captured_at": "2026-10-14T09:36:51.799318+00:00",
+        "stage": "student_atomicity"
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "evidence/屏幕截图 2026-10-14 190429.png",
+      "sha256": "e98d7d29ae9ee19f0f89cce48294bd46559c97cd1570e188358e41daee01c13f"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 190436.png",
+      "sha256": "6bc9e2f85d601b5ddb8316ad2bdd5d630bebc94931561061bde0322540105877"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 190441.png",
+      "sha256": "41b5952a7b1550ae46df97264d839e09ad0faf787488da43f33570944a20ba51"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 190452.png",
+      "sha256": "6e4c3f150cacba95437b22bca1bc4e48a91c19e05b3f40b2b4f782eb476299e2"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 190501.png",
+      "sha256": "04f3892226c7ef3a59c55cb2c040ac69b2fc2897e75a49397bbb73eb1bed25d0"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 190505.png",
+      "sha256": "71d298413013220e3cfa61103a0ea92828a975333636e39eba19adcfdcaa3faf"
+    }
+  ],
+  "status": "pending_teacher_screenshot_review",
+  "note": "学生生成清单不等于验收通过；教师须用包外复核记录逐张确认可见学号与运行标识。"
+}

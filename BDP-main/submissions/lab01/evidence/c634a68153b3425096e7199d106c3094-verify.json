@@ -1,0 +1,36 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "01",
+    "run_id": "c634a68153b3425096e7199d106c3094",
+    "captured_at": "2026-10-14T08:12:32.376395+00:00",
+    "stage": "verify"
+  },
+  "result": {
+    "endpoint": "http://127.0.0.1:4953",
+    "backend": "Moto S3 API emulator; volatile memory, not durable cloud storage",
+    "bucket": "bdp-teaching",
+    "key": "bronze/events/0d93bcd25e28047f804238c220bdb5b1d2dadf328647c07de85ba0104e8e2854.jsonl",
+    "bytes": 3892184,
+    "source_sha256": "0d93bcd25e28047f804238c220bdb5b1d2dadf328647c07de85ba0104e8e2854",
+    "download_sha256": "0d93bcd25e28047f804238c220bdb5b1d2dadf328647c07de85ba0104e8e2854",
+    "hash_matches": true,
+    "version_ids_differ": true
+  },
+  "artifacts": [
+    {
+      "file": "outputs/lab01/storage.json",
+      "sha256": "d64a230f493375a498afb895bc4b7fb29d7ae1e5b9b7dbd90e5380e4f7a8c56c",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "01",
+        "run_id": "c634a68153b3425096e7199d106c3094",
+        "captured_at": "2026-10-14T08:12:32.376395+00:00",
+        "stage": "storage"
+      }
+    }
+  ]
+}

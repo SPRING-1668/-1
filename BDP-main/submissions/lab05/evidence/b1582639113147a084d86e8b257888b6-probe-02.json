@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "05",
+    "run_id": "b1582639113147a084d86e8b257888b6",
+    "captured_at": "2026-10-14T11:08:21.930612+00:00",
+    "stage": "probe-02"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from coursekit.intelligence import SOURCE,read_jsonl,latest_documents; a=read_jsonl(SOURCE); b=latest_documents(a); print('raw=',len(a),'active=',len(b)); print([(x['doc_id'],x['version'],x['visibility'],x.get('status','approved')) for x in b])"
+  ],
+  "exit_code": 0,
+  "stdout": "raw= 16 active= 13\n[('access', 1, 'public', 'approved'), ('budget', 1, 'public', 'approved'), ('cache', 1, 'public', 'approved'), ('citation', 1, 'public', 'approved'), ('incident', 1, 'internal', 'approved'), ('maintenance', 1, 'internal', 'approved'), ('queue', 1, 'public', 'approved'), ('quota', 2, 'public', 'approved'), ('release', 1, 'public', 'approved'), ('retention', 1, 'public', 'approved'), ('storage', 1, 'public', 'approved'), ('stream', 1, 'public', 'approved'), ('upload', 1, 'public', 'approved')]\n",
+  "stderr": ""
+}

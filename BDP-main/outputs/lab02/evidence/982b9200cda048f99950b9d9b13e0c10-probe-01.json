@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "02",
+    "run_id": "982b9200cda048f99950b9d9b13e0c10",
+    "captured_at": "2026-10-14T09:00:52.630790+00:00",
+    "stage": "probe-01"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "import sys; print(sys.version); print(sys.executable)"
+  ],
+  "exit_code": 0,
+  "stdout": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]\nE:\\Desktop\\云计算课程\\BDP-main\\.venv\\Scripts\\python.exe\n",
+  "stderr": ""
+}

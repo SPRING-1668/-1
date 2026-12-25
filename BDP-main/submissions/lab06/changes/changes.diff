@@ -1,0 +1,24 @@
+--- before
++++ changed
+@@ -23,6 +23,7 @@
+ SOURCE = DATA / "raw" / "documents.jsonl"
+ QUESTIONS = DATA / "raw" / "questions.jsonl"
+ DEFAULT_THRESHOLD = 0.13
++SECOND_THRESHOLD = 0.15
+ DEFAULT_K = 3
+ CHUNK_SIZE = 160
+ CHUNK_OVERLAP = 32
+@@ -347,7 +348,12 @@
+               "citations": [], "answer": "当前可访问资料中没有足够依据，无法回答。"}
+     if reason:
+         return result
+-    evidence = hits[:min(2, len(hits))]
++    if len(hits) == 1:
++        evidence = hits
++    elif hits[1]["lexical_cosine"] >= SECOND_THRESHOLD:
++        evidence = hits[:2]
++    else:
++        evidence = hits[:1]
+     citations = [{"doc_id": h["doc_id"], "version": h["version"], "chunk_id": h["chunk_id"]} for h in evidence]
+     if generator == "extractive":
+         result["answer"] = "证据摘录（非大语言模型）：\n" + "\n".join(

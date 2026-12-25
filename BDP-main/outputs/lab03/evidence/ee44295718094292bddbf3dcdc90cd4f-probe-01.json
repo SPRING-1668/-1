@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "03",
+    "run_id": "ee44295718094292bddbf3dcdc90cd4f",
+    "captured_at": "2026-10-14T09:13:07.226377+00:00",
+    "stage": "probe-01"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from coursekit.common import read_json,sha256; m=read_json('data/manifests/silver.json'); assert m['silver_sha256']==sha256('data/silver/events.parquet'); print('rows=',m['rows']); print('silver hash verified')"
+  ],
+  "exit_code": 0,
+  "stdout": "rows= 20000\nsilver hash verified\n",
+  "stderr": ""
+}

@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>学号 2410311208 · 实验/项目 06</title><style>body{margin:0;font:16px/1.6 sans-serif;background:#f4f6f8;color:#142235}header{position:sticky;top:0;background:#142e50;color:white;padding:18px 24px;overflow-wrap:anywhere;z-index:2}header strong{font-size:24px}header small{display:block}main{padding:20px 24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:20px;border:1px solid #cbd5e1}@media print{header{position:fixed;top:0}main{padding-top:100px}}</style><header><strong>学号 2410311208 · 实验/项目 06</strong><small>run_id: 4e7c6de1c6d540f8a73e5e53826eb147 · 2026-10-14T15:06:37.718905+00:00 · failed-submission-manifest</small></header><main><p>本页展示本次运行的原始记录。截图必须完整保留顶部学号、编号、run_id和相关结果。该标识用于证据关联；原创性还须结合代码差异和现场验收。</p><pre>{
+  &quot;kind&quot;: &quot;coursekit.run&quot;,
+  &quot;_evidence&quot;: {
+    &quot;schema_version&quot;: 1,
+    &quot;student_id&quot;: &quot;2410311208&quot;,
+    &quot;experiment_id&quot;: &quot;06&quot;,
+    &quot;run_id&quot;: &quot;4e7c6de1c6d540f8a73e5e53826eb147&quot;,
+    &quot;captured_at&quot;: &quot;2026-10-14T15:06:37.718905+00:00&quot;,
+    &quot;stage&quot;: &quot;failed-submission-manifest&quot;
+  },
+  &quot;result&quot;: {
+    &quot;passed&quot;: false,
+    &quot;error&quot;: &quot;ValueError: 缺少带学号的PNG/JPEG实际截图。&quot;
+  },
+  &quot;artifacts&quot;: [],
+  &quot;stderr&quot;: &quot;Traceback (most recent call last):\n  File \&quot;E:\\Desktop\\云计算课程\\BDP-main\\coursekit\\__main__.py\&quot;, line 84, in main\n    emit(args.lab, &#x27;submission&#x27;, build_submission(args.directory, args.lab, args.report))\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;E:\\Desktop\\云计算课程\\BDP-main\\coursekit\\evidence.py\&quot;, line 175, in build_submission\n    runs, screenshots = _validate_content(root, files, report, student, lab)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;E:\\Desktop\\云计算课程\\BDP-main\\coursekit\\evidence.py\&quot;, line 165, in _validate_content\n    raise ValueError(&#x27;缺少带学号的PNG/JPEG实际截图。&#x27;)\nValueError: 缺少带学号的PNG/JPEG实际截图。\n&quot;,
+  &quot;exit_code&quot;: 1
+}</pre></main></html>

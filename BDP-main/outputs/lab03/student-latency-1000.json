@@ -1,0 +1,48 @@
+{
+  "slow_ms": 1000,
+  "worker_pids": {
+    "tcp://127.0.0.1:8639": 25060,
+    "tcp://127.0.0.1:8642": 3312
+  },
+  "matches_sql": true,
+  "aggregate": [
+    {
+      "service": "assistant",
+      "requests": 14008,
+      "latency_ms_sum": 28448309,
+      "slow_requests": 10589,
+      "errors": 543,
+      "mean_latency_ms": 2030.8615790976585,
+      "slow_rate": 0.7559251856082239,
+      "error_rate": 0.03876356367789834
+    },
+    {
+      "service": "batch",
+      "requests": 2023,
+      "latency_ms_sum": 4079006,
+      "slow_requests": 1519,
+      "errors": 78,
+      "mean_latency_ms": 2016.3153732081068,
+      "slow_rate": 0.7508650519031141,
+      "error_rate": 0.03855659911023233
+    },
+    {
+      "service": "search",
+      "requests": 3969,
+      "latency_ms_sum": 8137035,
+      "slow_requests": 3043,
+      "errors": 179,
+      "mean_latency_ms": 2050.1473922902496,
+      "slow_rate": 0.7666918619299572,
+      "error_rate": 0.04509952128999748
+    }
+  ],
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "03",
+    "run_id": "e3ecc365092241838cb020c81cd0a3c5",
+    "captured_at": "2026-10-14T09:17:57.614497+00:00",
+    "stage": "student-latency-1000"
+  }
+}

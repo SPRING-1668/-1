@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>学号 2410311208 · 实验/项目 99</title><style>body{margin:0;font:16px/1.6 sans-serif;background:#f4f6f8;color:#142235}header{position:sticky;top:0;background:#142e50;color:white;padding:18px 24px;overflow-wrap:anywhere;z-index:2}header strong{font-size:24px}header small{display:block}main{padding:20px 24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:20px;border:1px solid #cbd5e1}@media print{header{position:fixed;top:0}main{padding-top:100px}}</style><header><strong>学号 2410311208 · 实验/项目 99</strong><small>run_id: 51141f78c0a14840a7efa82656058e38 · 2026-12-23T14:02:19.470021+00:00 · naive-vs-dedup</small></header><main><p>本页展示本次运行的原始记录。截图必须完整保留顶部学号、编号、run_id和相关结果。本项目由教师核对项目文件与运行结果，无需现场答辩。</p><pre>{
+  &quot;kind&quot;: &quot;coursekit.run&quot;,
+  &quot;_evidence&quot;: {
+    &quot;schema_version&quot;: 1,
+    &quot;student_id&quot;: &quot;2410311208&quot;,
+    &quot;experiment_id&quot;: &quot;99&quot;,
+    &quot;run_id&quot;: &quot;51141f78c0a14840a7efa82656058e38&quot;,
+    &quot;captured_at&quot;: &quot;2026-12-23T14:02:19.470021+00:00&quot;,
+    &quot;stage&quot;: &quot;naive-vs-dedup&quot;
+  },
+  &quot;result&quot;: null,
+  &quot;artifacts&quot;: [],
+  &quot;command&quot;: [
+    &quot;e:\\Desktop\\云计算课程\\BDP-main\\.venv\\Scripts\\python.exe&quot;,
+    &quot;.\\usage-dashboard\\src\\compare.py&quot;,
+    &quot;--replay&quot;,
+    &quot;.\\usage-dashboard\\work\\logs\\replay.jsonl&quot;,
+    &quot;--dedup-db&quot;,
+    &quot;.\\usage-dashboard\\work\\db\\dedup.db&quot;,
+    &quot;--naive-db&quot;,
+    &quot;.\\usage-dashboard\\work\\db\\naive.db&quot;,
+    &quot;--out&quot;,
+    &quot;.\\usage-dashboard\\work\\comparison.json&quot;
+  ],
+  &quot;exit_code&quot;: 0,
+  &quot;stdout&quot;: &quot;{\n  \&quot;log\&quot;: \&quot;usage-dashboard\\\\work\\\\logs\\\\replay.jsonl\&quot;,\n  \&quot;db\&quot;: \&quot;usage-dashboard\\\\work\\\\db\\\\dedup.db\&quot;,\n  \&quot;mode\&quot;: \&quot;dedup\&quot;,\n  \&quot;rows_read\&quot;: 20100,\n  \&quot;rows_inserted\&quot;: 20000,\n  \&quot;duplicates_ignored\&quot;: 100,\n  \&quot;duplicates_ignored_total\&quot;: 100,\n  \&quot;checkpoint_bytes\&quot;: 2839807,\n  \&quot;log_bytes\&quot;: 2839807\n}\n{\n  \&quot;log\&quot;: \&quot;usage-dashboard\\\\work\\\\logs\\\\replay.jsonl\&quot;,\n  \&quot;db\&quot;: \&quot;usage-dashboard\\\\work\\\\db\\\\naive.db\&quot;,\n  \&quot;mode\&quot;: \&quot;naive\&quot;,\n  \&quot;rows_read\&quot;: 20100,\n  \&quot;rows_inserted\&quot;: 20100,\n  \&quot;duplicates_ignored\&quot;: 0,\n  \&quot;duplicates_ignored_total\&quot;: 0,\n  \&quot;checkpoint_bytes\&quot;: 2839807,\n  \&quot;log_bytes\&quot;: 2839807\n}\n\n== 服务用量对照 ==\n服务       不去重 requests  去重 requests  虚增   批处理基准  一致\nassistant           14075          14005     70       14005 是\nbatch                2066           2051     15        2051 是\nsearch               3959           3944     15        3944 是\n\n合计：不去重 20100 请求 / 18197964 tokens；去重 20000 请求 / 18101103 tokens\n虚增：100 请求 / 96861 tokens，虚增率 0.5000%\n与批处理基准逐服务一致：是\n&quot;,
+  &quot;stderr&quot;: &quot;&quot;
+}</pre></main></html>

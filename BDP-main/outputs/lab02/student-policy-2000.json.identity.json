@@ -1,0 +1,12 @@
+{
+  "file": "outputs/lab02/student-policy-2000.json",
+  "sha256": "a59dfd4e45bd8250464ee7b21ab6b9aecc4539c460f69ba4435b239f3f745fd5",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "02",
+    "run_id": "3b004e5ee4004812b60f8149f40e7b9b",
+    "captured_at": "2026-10-14T09:02:56.794898+00:00",
+    "stage": "student_quality_policy"
+  }
+}

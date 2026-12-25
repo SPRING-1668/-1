@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>学号 2410311208 · 实验/项目 99</title><style>body{margin:0;font:16px/1.6 sans-serif;background:#f4f6f8;color:#142235}header{position:sticky;top:0;background:#142e50;color:white;padding:18px 24px;overflow-wrap:anywhere;z-index:2}header strong{font-size:24px}header small{display:block}main{padding:20px 24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:20px;border:1px solid #cbd5e1}@media print{header{position:fixed;top:0}main{padding-top:100px}}</style><header><strong>学号 2410311208 · 实验/项目 99</strong><small>run_id: 51d16fe26f6445d9859127c2b1f8f429 · 2026-12-23T14:03:25.114228+00:00 · http-query</small></header><main><p>本页展示本次运行的原始记录。截图必须完整保留顶部学号、编号、run_id和相关结果。本项目由教师核对项目文件与运行结果，无需现场答辩。</p><pre>{
+  &quot;kind&quot;: &quot;coursekit.run&quot;,
+  &quot;_evidence&quot;: {
+    &quot;schema_version&quot;: 1,
+    &quot;student_id&quot;: &quot;2410311208&quot;,
+    &quot;experiment_id&quot;: &quot;99&quot;,
+    &quot;run_id&quot;: &quot;51d16fe26f6445d9859127c2b1f8f429&quot;,
+    &quot;captured_at&quot;: &quot;2026-12-23T14:03:25.114228+00:00&quot;,
+    &quot;stage&quot;: &quot;http-query&quot;
+  },
+  &quot;result&quot;: null,
+  &quot;artifacts&quot;: [],
+  &quot;command&quot;: [
+    &quot;e:\\Desktop\\云计算课程\\BDP-main\\.venv\\Scripts\\python.exe&quot;,
+    &quot;.\\usage-dashboard\\src\\http_demo.py&quot;,
+    &quot;--replay&quot;,
+    &quot;.\\usage-dashboard\\work\\logs\\replay.jsonl&quot;,
+    &quot;--db&quot;,
+    &quot;.\\usage-dashboard\\work\\db\\dedup.db&quot;,
+    &quot;--out&quot;,
+    &quot;.\\usage-dashboard\\work\\http.json&quot;
+  ],
+  &quot;exit_code&quot;: 0,
+  &quot;stdout&quot;: &quot;== 1. 全量重扫日志（批处理口径）==\n三次全表扫描中位数 132.3 ms（日志 2773 KB）\n\n== 2. 查询接口 /usage 连续 200 次 ==\np50 22.79 ms，p95 25.63 ms，最大 94.80 ms\n\n== 3. 接口返回的看板数据 ==\n总请求 20000，总 tokens 18101103，忽略重发 100，checkpoint 2839807 字节\n  assistant  requests=14005  tokens=12661020\n  batch      requests=2051   tokens=1854018\n  search     requests=3944   tokens=3586065\n\n查询接口 p95 比全量重扫快 5.2 倍\n&quot;,
+  &quot;stderr&quot;: &quot;&quot;
+}</pre></main></html>

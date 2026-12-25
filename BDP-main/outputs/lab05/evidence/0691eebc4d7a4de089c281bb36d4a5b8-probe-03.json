@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "05",
+    "run_id": "0691eebc4d7a4de089c281bb36d4a5b8",
+    "captured_at": "2026-10-14T11:40:02.711371+00:00",
+    "stage": "probe-03"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from coursekit.intelligence import load_index; i=load_index(); print('chunks=',len(i['chunks'])); print([(x['chunk_id'],x['start'],x['end']) for x in i['chunks'][:4]])"
+  ],
+  "exit_code": 0,
+  "stdout": "chunks= 13\n[('access@v1:0-84', 0, 84), ('budget@v1:0-78', 0, 78), ('cache@v1:0-69', 0, 69), ('citation@v1:0-72', 0, 72)]\n",
+  "stderr": ""
+}

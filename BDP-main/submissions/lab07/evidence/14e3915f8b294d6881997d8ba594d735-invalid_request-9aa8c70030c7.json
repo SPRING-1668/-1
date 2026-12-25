@@ -1,0 +1,26 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "07",
+    "run_id": "14e3915f8b294d6881997d8ba594d735",
+    "captured_at": "2026-10-14T15:13:07.559602+00:00",
+    "stage": "invalid_request-9aa8c70030c7"
+  },
+  "result": {
+    "detail": "1 validation error:\n  {'type': 'literal_error', 'loc': ('body', 'role'), 'msg': \"Input should be 'public' or 'internal'\", 'input': 'administrator', 'ctx': {'expected': \"'public' or 'internal'\"}}\n\n  File \"E:\\Desktop\\云计算课程\\BDP-main\\coursekit\\service.py\", line 173, in ask_endpoint\n    POST /ask",
+    "passed": false,
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311208",
+      "experiment_id": "07",
+      "run_id": "14e3915f8b294d6881997d8ba594d735",
+      "captured_at": "2026-10-14T15:13:07.559602+00:00",
+      "stage": "invalid_request-9aa8c70030c7"
+    },
+    "evidence_json_url": "/evidence-files/14e3915f8b294d6881997d8ba594d735-invalid_request-9aa8c70030c7.json",
+    "evidence_html_url": "/evidence-files/14e3915f8b294d6881997d8ba594d735-invalid_request-9aa8c70030c7.html"
+  },
+  "artifacts": []
+}

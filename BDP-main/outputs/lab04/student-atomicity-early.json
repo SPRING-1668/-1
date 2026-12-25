@@ -1,0 +1,16 @@
+{
+  "commit_early": true,
+  "rows_after_failure": 1,
+  "offset_after_failure": 0,
+  "atomic_contract_passed": false,
+  "final_rows": 1,
+  "final_offset": 1,
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "04",
+    "run_id": "c3f75ebdedb9433db2c63af6091b9891",
+    "captured_at": "2026-10-14T09:36:28.166185+00:00",
+    "stage": "student-atomicity-early"
+  }
+}

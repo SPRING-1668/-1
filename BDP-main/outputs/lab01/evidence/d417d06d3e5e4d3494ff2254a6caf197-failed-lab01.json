@@ -1,0 +1,18 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "01",
+    "run_id": "d417d06d3e5e4d3494ff2254a6caf197",
+    "captured_at": "2026-10-14T08:05:44.928727+00:00",
+    "stage": "failed-lab01"
+  },
+  "result": {
+    "passed": false,
+    "error": "ModuleNotFoundError: No module named 'boto3'"
+  },
+  "artifacts": [],
+  "stderr": "Traceback (most recent call last):\n  File \"E:\\Desktop\\云计算课程\\BDP-main\\coursekit\\__main__.py\", line 64, in main\n    getattr(pipeline, name)(**kwargs)\n  File \"E:\\Desktop\\云计算课程\\BDP-main\\coursekit\\pipeline.py\", line 58, in lab01\n    import boto3\nModuleNotFoundError: No module named 'boto3'\n",
+  "exit_code": 1
+}

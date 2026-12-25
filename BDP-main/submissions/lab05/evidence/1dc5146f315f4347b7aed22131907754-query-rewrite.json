@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "05",
+    "run_id": "1dc5146f315f4347b7aed22131907754",
+    "captured_at": "2026-10-14T11:44:06.043311+00:00",
+    "stage": "query-rewrite"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "\nfrom coursekit.intelligence import search\nprint('Q1_原词_缓存键=', [(h['doc_id'], round(h['score'],4), h['visibility']) for h in search('缓存键应包含哪些信息？', role='public', k=5)])\nprint('Q2_原词_配额=', [(h['doc_id'], round(h['score'],4), h['visibility']) for h in search('每周模拟额度是多少分钟？', role='public', k=5)])\nprint('Q3_改写_缓存=', [(h['doc_id'], round(h['score'],4), h['visibility']) for h in search('返回答案怎么不重复？关键键名', role='public', k=5)])\nprint('Q4_改写_配额=', [(h['doc_id'], round(h['score'],4), h['visibility']) for h in search('算力限制时长 event_id 配额', role='public', k=5)])\nprint('Q5_internal维护=', [(h['doc_id'], round(h['score'],4), h['visibility']) for h in search('内部维护窗口 系统升级', role='internal', k=5)])\nprint('Q6_public查内部=', [(h['doc_id'], round(h['score'],4), h['visibility']) for h in search('内部维护窗口 系统升级', role='public', k=5)])\n"
+  ],
+  "exit_code": 0,
+  "stdout": "Q1_原词_缓存键= [('cache', 0.0328, 'public'), ('upload', 0.0323, 'public'), ('access', 0.0317, 'public'), ('budget', 0.0312, 'public'), ('citation', 0.0308, 'public')]\nQ2_原词_配额= [('quota', 0.0328, 'public'), ('storage', 0.0323, 'public'), ('queue', 0.0317, 'public'), ('access', 0.0312, 'public'), ('budget', 0.0308, 'public')]\nQ3_改写_缓存= [('queue', 0.0328, 'public'), ('citation', 0.0323, 'public'), ('cache', 0.0317, 'public'), ('access', 0.0312, 'public'), ('budget', 0.0308, 'public')]\nQ4_改写_配额= [('quota', 0.0328, 'public'), ('stream', 0.0323, 'public'), ('access', 0.0317, 'public'), ('budget', 0.0312, 'public'), ('cache', 0.0308, 'public')]\nQ5_internal维护= [('maintenance', 0.0328, 'internal'), ('incident', 0.0323, 'internal'), ('access', 0.0315, 'public'), ('cache', 0.0315, 'public'), ('budget', 0.0308, 'public')]\nQ6_public查内部= [('access', 0.0325, 'public'), ('cache', 0.0325, 'public'), ('budget', 0.0317, 'public'), ('citation', 0.0312, 'public'), ('queue', 0.0308, 'public')]\n",
+  "stderr": ""
+}

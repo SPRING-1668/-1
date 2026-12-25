@@ -1,0 +1,211 @@
+{
+  "kind": "coursekit.submission",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "99",
+    "run_id": "a4038cd42eaf4c2c8430ef76a9be0032",
+    "captured_at": "2026-12-23T14:35:15.731301+00:00",
+    "stage": "submission"
+  },
+  "report": {
+    "file": "README.md",
+    "sha256": "60f36e78aded3a308acca636e8d5b9725679f4264ab85ec63db261d2e5d0608d"
+  },
+  "files": [
+    {
+      "file": "evidence/0217efa9b9514a9796d2d1bef1dd83c8-recovery.html",
+      "sha256": "8a5fc785deddbd7cbd6964859b2f16995782441fcc815202c678dc03d9066361"
+    },
+    {
+      "file": "evidence/0217efa9b9514a9796d2d1bef1dd83c8-recovery.json",
+      "sha256": "f94d71cd3837c68fe63cf649e7505d169efb56af26bc9926db2f7cd602fb52e0"
+    },
+    {
+      "file": "evidence/51141f78c0a14840a7efa82656058e38-naive-vs-dedup.html",
+      "sha256": "f425e40fd86c7bda3e3bbcd2056b93f9cd27f505296870be3ecf19bb9373dbae"
+    },
+    {
+      "file": "evidence/51141f78c0a14840a7efa82656058e38-naive-vs-dedup.json",
+      "sha256": "cb5018da93688bd8a3a5c799e3362c0f877f99c5c4b05ed4b10f6efb8c86a065"
+    },
+    {
+      "file": "evidence/51d16fe26f6445d9859127c2b1f8f429-http-query.html",
+      "sha256": "548d5e23c0da7d7ba661ca21273d7b88214ad058e8ff1d777cb3290f91e78017"
+    },
+    {
+      "file": "evidence/51d16fe26f6445d9859127c2b1f8f429-http-query.json",
+      "sha256": "81ce7f65fb45c4e8af933fc08e71bf66f2de04ac819b6439ee17fd5c41357adf"
+    },
+    {
+      "file": "evidence/83e1cb187c1b43e5a9bf509583dd8976-generate.html",
+      "sha256": "ed90b0658ddcc1a73541b6ab7c584c72562ae76e179f135b62578febc6c640f1"
+    },
+    {
+      "file": "evidence/83e1cb187c1b43e5a9bf509583dd8976-generate.json",
+      "sha256": "c36a2ab5afce3c2271d27c2e80747fd47f96dbb3a2c354429c2e166130b7f079"
+    },
+    {
+      "file": "evidence/99-01-start.png",
+      "sha256": "4f2d933af2dd9569e3fd2421f60be6f9d1e8c151a809e2a060591f285f9d693d"
+    },
+    {
+      "file": "evidence/99-02-generate.png",
+      "sha256": "a9686b63abf118360fb3834ee8d106eb936dbb2752ecf458492093533f9041d6"
+    },
+    {
+      "file": "evidence/99-03-batch-reference.png",
+      "sha256": "ff3779e23e6d99125f09e6ef37e7603599f9237baf798b552fdb295a54bde03e"
+    },
+    {
+      "file": "evidence/99-04-naive-vs-dedup.png",
+      "sha256": "f1b6bf03b3bbe9cede5ff6ca22b1f5f1fb319bc91774e9505924032ab49e18d6"
+    },
+    {
+      "file": "evidence/99-05-recovery.png",
+      "sha256": "212b1f519853c376bf455c3af06dc21fd3896bdfa7fa6e56527679c517fa87dc"
+    },
+    {
+      "file": "evidence/99-06-http-query.png",
+      "sha256": "0eff175b2407b331e5a33dda1cb39652125e418adb29f000147cd1a24dbf5724"
+    },
+    {
+      "file": "evidence/d55882cf44f24fedab97c4d99ebfc17a-start.html",
+      "sha256": "54ee741de0b647195077273c1f0a5805e02820826614396537117f5441830e82"
+    },
+    {
+      "file": "evidence/d55882cf44f24fedab97c4d99ebfc17a-start.json",
+      "sha256": "dccc2dd6d462ee4aea3e0f6751e78c7c51c3a0ed352bd85b59f677d1678fd623"
+    },
+    {
+      "file": "evidence/e3121c51e1ae462c88102ffa253cc710-batch-reference.html",
+      "sha256": "a6eb630b255e77dc6ed10f90ab8fc20e375b0f7ef25c317f8328e5ea8e270f47"
+    },
+    {
+      "file": "evidence/e3121c51e1ae462c88102ffa253cc710-batch-reference.json",
+      "sha256": "a420a41c082879b614e367bf4b9bc9b4d21c1e6b7b27c20c26d6acd894215119"
+    },
+    {
+      "file": "README.md",
+      "sha256": "60f36e78aded3a308acca636e8d5b9725679f4264ab85ec63db261d2e5d0608d"
+    },
+    {
+      "file": "scripts/generate_logs.py",
+      "sha256": "eed85cdca690666147cf6e69280bc8272ac98963d0dc5474450fe1b52ac9baae"
+    },
+    {
+      "file": "src/batch_reference.py",
+      "sha256": "7c4229e9325c6d125045759e796cda9b1cc943800572ba1dcf201c774912538b"
+    },
+    {
+      "file": "src/compare.py",
+      "sha256": "4a01b91cc8aba855c6118e32e4658437de8107cc58f385850af5505fdebdb138"
+    },
+    {
+      "file": "src/consumer.py",
+      "sha256": "7710cbff4128e6432827ba04437551886a63f222a8e0da2587452116277a022c"
+    },
+    {
+      "file": "src/dashboard.py",
+      "sha256": "8711c53313c0122549878a7702509d99dd0b3ca1e645e60732aacd2248e798fb"
+    },
+    {
+      "file": "src/http_demo.py",
+      "sha256": "b8ff00aaf39d6677a8fd59cfa532048425fd8e6385edb003f1ed1ca28f44d9f9"
+    },
+    {
+      "file": "src/recovery.py",
+      "sha256": "bdd07db3b381e915b8639db2959b3d01963ab4573108fbf1361fd894db3b4174"
+    }
+  ],
+  "runs": [
+    {
+      "file": "evidence/0217efa9b9514a9796d2d1bef1dd83c8-recovery.json",
+      "sha256": "f94d71cd3837c68fe63cf649e7505d169efb56af26bc9926db2f7cd602fb52e0",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "99",
+        "run_id": "0217efa9b9514a9796d2d1bef1dd83c8",
+        "captured_at": "2026-12-23T14:02:26.535572+00:00",
+        "stage": "recovery"
+      }
+    },
+    {
+      "file": "evidence/51141f78c0a14840a7efa82656058e38-naive-vs-dedup.json",
+      "sha256": "cb5018da93688bd8a3a5c799e3362c0f877f99c5c4b05ed4b10f6efb8c86a065",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "99",
+        "run_id": "51141f78c0a14840a7efa82656058e38",
+        "captured_at": "2026-12-23T14:02:19.470021+00:00",
+        "stage": "naive-vs-dedup"
+      }
+    },
+    {
+      "file": "evidence/51d16fe26f6445d9859127c2b1f8f429-http-query.json",
+      "sha256": "81ce7f65fb45c4e8af933fc08e71bf66f2de04ac819b6439ee17fd5c41357adf",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "99",
+        "run_id": "51d16fe26f6445d9859127c2b1f8f429",
+        "captured_at": "2026-12-23T14:03:25.114228+00:00",
+        "stage": "http-query"
+      }
+    },
+    {
+      "file": "evidence/83e1cb187c1b43e5a9bf509583dd8976-generate.json",
+      "sha256": "c36a2ab5afce3c2271d27c2e80747fd47f96dbb3a2c354429c2e166130b7f079",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "99",
+        "run_id": "83e1cb187c1b43e5a9bf509583dd8976",
+        "captured_at": "2026-12-23T14:01:49.701964+00:00",
+        "stage": "generate"
+      }
+    },
+    {
+      "file": "evidence/e3121c51e1ae462c88102ffa253cc710-batch-reference.json",
+      "sha256": "a420a41c082879b614e367bf4b9bc9b4d21c1e6b7b27c20c26d6acd894215119",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "99",
+        "run_id": "e3121c51e1ae462c88102ffa253cc710",
+        "captured_at": "2026-12-23T14:01:57.547070+00:00",
+        "stage": "batch-reference"
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "evidence/99-01-start.png",
+      "sha256": "4f2d933af2dd9569e3fd2421f60be6f9d1e8c151a809e2a060591f285f9d693d"
+    },
+    {
+      "file": "evidence/99-02-generate.png",
+      "sha256": "a9686b63abf118360fb3834ee8d106eb936dbb2752ecf458492093533f9041d6"
+    },
+    {
+      "file": "evidence/99-03-batch-reference.png",
+      "sha256": "ff3779e23e6d99125f09e6ef37e7603599f9237baf798b552fdb295a54bde03e"
+    },
+    {
+      "file": "evidence/99-04-naive-vs-dedup.png",
+      "sha256": "f1b6bf03b3bbe9cede5ff6ca22b1f5f1fb319bc91774e9505924032ab49e18d6"
+    },
+    {
+      "file": "evidence/99-05-recovery.png",
+      "sha256": "212b1f519853c376bf455c3af06dc21fd3896bdfa7fa6e56527679c517fa87dc"
+    },
+    {
+      "file": "evidence/99-06-http-query.png",
+      "sha256": "0eff175b2407b331e5a33dda1cb39652125e418adb29f000147cd1a24dbf5724"
+    }
+  ],
+  "status": "pending_teacher_screenshot_review",
+  "note": "提交清单仅用于材料预检查，须经授课老师逐张复核后方可验收。"
+}

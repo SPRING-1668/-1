@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "05",
+    "run_id": "30de550c5c90470d81c716ec2b1d2e0b",
+    "captured_at": "2026-10-14T11:42:07.797018+00:00",
+    "stage": "probe-block-01"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "\nfrom copy import deepcopy\nfrom coursekit.intelligence import load_index, search\ni = load_index()\nprint('positive_public=', [h['doc_id'] for h in search('缓存键', role='public', k=5, method='tfidf', index=i)])\nprint('positive_internal=', [h['doc_id'] for h in search('内部维护窗口', role='internal', k=20, method='tfidf', index=i)])\nbad = deepcopy(i)\nfor chunk in bad['chunks']:\n    if chunk['doc_id'] == 'maintenance':\n        chunk['visibility'] = 'partner'\nprint('unknown_visibility=', [h['doc_id'] for h in search('内部维护窗口', role='internal', k=20, method='tfidf', index=bad)])\n"
+  ],
+  "exit_code": 0,
+  "stdout": "positive_public= ['cache', 'upload', 'access', 'budget', 'citation']\npositive_internal= ['maintenance', 'incident', 'access', 'cache', 'budget', 'citation', 'queue', 'quota', 'release', 'retention', 'storage', 'stream', 'upload']\nunknown_visibility= ['incident', 'access', 'cache', 'budget', 'citation', 'queue', 'quota', 'release', 'retention', 'storage', 'stream', 'upload']\n",
+  "stderr": ""
+}

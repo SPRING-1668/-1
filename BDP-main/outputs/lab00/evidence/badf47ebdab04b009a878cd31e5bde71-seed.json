@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "00",
+    "run_id": "badf47ebdab04b009a878cd31e5bde71",
+    "captured_at": "2026-10-14T08:05:16.719744+00:00",
+    "stage": "seed"
+  },
+  "result": {
+    "valid_unique": 20000,
+    "duplicates": 100,
+    "invalid": 2,
+    "raw_rows": 20102,
+    "sha256": "0d93bcd25e28047f804238c220bdb5b1d2dadf328647c07de85ba0104e8e2854",
+    "seed": 42
+  },
+  "artifacts": []
+}

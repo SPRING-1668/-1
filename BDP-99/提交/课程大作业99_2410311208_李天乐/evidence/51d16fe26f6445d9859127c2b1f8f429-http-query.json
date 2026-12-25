@@ -1,0 +1,26 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "99",
+    "run_id": "51d16fe26f6445d9859127c2b1f8f429",
+    "captured_at": "2026-12-23T14:03:25.114228+00:00",
+    "stage": "http-query"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    "e:\\Desktop\\云计算课程\\BDP-main\\.venv\\Scripts\\python.exe",
+    ".\\usage-dashboard\\src\\http_demo.py",
+    "--replay",
+    ".\\usage-dashboard\\work\\logs\\replay.jsonl",
+    "--db",
+    ".\\usage-dashboard\\work\\db\\dedup.db",
+    "--out",
+    ".\\usage-dashboard\\work\\http.json"
+  ],
+  "exit_code": 0,
+  "stdout": "== 1. 全量重扫日志（批处理口径）==\n三次全表扫描中位数 132.3 ms（日志 2773 KB）\n\n== 2. 查询接口 /usage 连续 200 次 ==\np50 22.79 ms，p95 25.63 ms，最大 94.80 ms\n\n== 3. 接口返回的看板数据 ==\n总请求 20000，总 tokens 18101103，忽略重发 100，checkpoint 2839807 字节\n  assistant  requests=14005  tokens=12661020\n  batch      requests=2051   tokens=1854018\n  search     requests=3944   tokens=3586065\n\n查询接口 p95 比全量重扫快 5.2 倍\n",
+  "stderr": ""
+}

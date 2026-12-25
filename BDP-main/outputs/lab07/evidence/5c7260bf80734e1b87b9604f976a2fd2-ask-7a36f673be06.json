@@ -1,0 +1,92 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "07",
+    "run_id": "5c7260bf80734e1b87b9604f976a2fd2",
+    "captured_at": "2026-10-14T15:11:08.748671+00:00",
+    "stage": "ask-7a36f673be06"
+  },
+  "result": {
+    "question": "内部维护窗口是什么时间？",
+    "role": "internal",
+    "generator": "extractive",
+    "refused": false,
+    "refusal_reason": null,
+    "hits": [
+      {
+        "doc_id": "maintenance",
+        "title": "内部维护窗口",
+        "version": 1,
+        "visibility": "internal",
+        "text": "内部维护窗口固定为周日03:00至04:00。维护任务代号为蓝鹭。此文档仅供内部角色查询，公开知识库不得展示维护窗口或任务代号。",
+        "updated_at": "2026-09-01T00:00:00Z",
+        "status": "approved",
+        "start": 0,
+        "end": 64,
+        "chunk_id": "maintenance@v1:0-64",
+        "score": 0.03278688524590164,
+        "lexical_cosine": 0.6282925929652063,
+        "primary_score": 0.6282925929652063,
+        "bm25_score": 15.83340424986428
+      },
+      {
+        "doc_id": "incident",
+        "title": "内部事故升级",
+        "version": 1,
+        "visibility": "internal",
+        "text": "模拟服务的内部事故升级：连续五分钟错误率超过5%时通知值班维护人员，严重级别记为P1。值班代号为星桥。禁止将内部值班代号放入公开日志。",
+        "updated_at": "2026-09-01T00:00:00Z",
+        "status": "approved",
+        "start": 0,
+        "end": 67,
+        "chunk_id": "incident@v1:0-67",
+        "score": 0.03225806451612903,
+        "lexical_cosine": 0.11512257227466544,
+        "primary_score": 0.11512257227466544,
+        "bm25_score": 3.5813133444292955
+      },
+      {
+        "doc_id": "quota",
+        "title": "模拟服务用户配额",
+        "version": 2,
+        "visibility": "public",
+        "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "updated_at": "2026-09-01T00:00:00Z",
+        "status": "approved",
+        "start": 0,
+        "end": 54,
+        "chunk_id": "quota@v2:0-54",
+        "score": 0.031746031746031744,
+        "lexical_cosine": 0.034087073062538664,
+        "primary_score": 0.034087073062538664,
+        "bm25_score": 1.5100056689363637
+      }
+    ],
+    "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+    "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+    "threshold": 0.13,
+    "citations": [
+      {
+        "doc_id": "maintenance",
+        "version": 1,
+        "chunk_id": "maintenance@v1:0-64"
+      }
+    ],
+    "answer": "证据摘录（非大语言模型）：\n[maintenance@v1:0-64] 内部维护窗口固定为周日03:00至04:00。维护任务代号为蓝鹭。此文档仅供内部角色查询，公开知识库不得展示维护窗口或任务代号。",
+    "citation_exists": true,
+    "cache_hit": false,
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311208",
+      "experiment_id": "07",
+      "run_id": "5c7260bf80734e1b87b9604f976a2fd2",
+      "captured_at": "2026-10-14T15:11:08.748671+00:00",
+      "stage": "ask-7a36f673be06"
+    },
+    "evidence_json_url": "/evidence-files/5c7260bf80734e1b87b9604f976a2fd2-ask-7a36f673be06.json",
+    "evidence_html_url": "/evidence-files/5c7260bf80734e1b87b9604f976a2fd2-ask-7a36f673be06.html"
+  },
+  "artifacts": []
+}

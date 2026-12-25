@@ -1,2 +1,16 @@
-/.screenshots
-/云计算与大数据处理_实验报告模版.docx
+# 虚拟环境与依赖
+.venv/
+**/node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# SQLite 临时文件
+*.db-wal
+*.db-shm
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "02",
+    "run_id": "fd127da4c3b745d586dc95a82261197b",
+    "captured_at": "2026-10-14T09:04:19.535744+00:00",
+    "stage": "probe-03"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from coursekit.common import read_json,sha256; m=read_json('data/manifests/silver.json'); assert sha256('data/raw/events.jsonl')==m['source_sha256'], 'source mismatch'; assert sha256('data/silver/events.parquet')==m['silver_sha256'], 'silver mismatch'; assert sha256('data/gold/service_daily.parquet')==m['gold_sha256'], 'gold mismatch'; print('manifest hashes match all 3 files'); print('source:', m['source_sha256']); print('silver:', m['silver_sha256']); print('gold:', m['gold_sha256'])"
+  ],
+  "exit_code": 0,
+  "stdout": "manifest hashes match all 3 files\nsource: 0d93bcd25e28047f804238c220bdb5b1d2dadf328647c07de85ba0104e8e2854\nsilver: 516b3d78aab91c1487d9a24979eaef514c5acb7309d0d82a6688a762836634dc\ngold: 654e0aeb835565d09b61f965015b61c3442c78e3cc320ca6e1e25b94e02dfc6e\n",
+  "stderr": ""
+}

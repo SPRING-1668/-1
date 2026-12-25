@@ -1,0 +1,367 @@
+{
+  "kind": "coursekit.submission",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "06",
+    "run_id": "cf8bb5650965458b94ed83f1e78e5f7f",
+    "captured_at": "2026-10-14T15:09:37.003742+00:00",
+    "stage": "submission"
+  },
+  "report": {
+    "file": "report.md",
+    "sha256": "81408f059daf228d7ac3837ebfffa1935ec39bd9d308a5e22d1c35921d7253f0"
+  },
+  "files": [
+    {
+      "file": "changes/changes.diff",
+      "sha256": "7d284b761ab9faa451ee62bc2e90f8a86e3bfd999fca303a29cd8f792c811e2c"
+    },
+    {
+      "file": "changes/intelligence_before.py",
+      "sha256": "8848ed3e734f8167865c1b50242715c7c15e4c3876d980fa1e5c0a15146bb2c9"
+    },
+    {
+      "file": "changes/intelligence_changed.py",
+      "sha256": "5ff45f62fd7f43cec75e715ae7db2f5fa328d184346503b772530e7d28edb097"
+    },
+    {
+      "file": "evidence/000e98c079594c98afc9a1aa2f03178d-probe-block-01.html",
+      "sha256": "9d4cf176c5af593316ce17dc635ec95ccd9c169f2c1a1c1d4bfdc67908633956"
+    },
+    {
+      "file": "evidence/000e98c079594c98afc9a1aa2f03178d-probe-block-01.json",
+      "sha256": "2691c8a68a928ba1985ebc302ce5102ac3ae70d65ae70ce475c505160fa08e40"
+    },
+    {
+      "file": "evidence/0035aca296944b44a643753d15e2feb8-evaluation.html",
+      "sha256": "ba1144099f7829383a64625fb587a0e22ec08827b8ecde2dd0457b1c66e4da31"
+    },
+    {
+      "file": "evidence/0035aca296944b44a643753d15e2feb8-evaluation.json",
+      "sha256": "ac2a430e5e5549f79895cfcb6c8cb6b946b197465b7b48d984b6a689231f19db"
+    },
+    {
+      "file": "evidence/23c79f9808de4a579240daf6113e8265-probe-02.html",
+      "sha256": "84ff676fcc388f57b34eb34d559753e98f43fd0a09ebbcaac07ecc4b744e8c13"
+    },
+    {
+      "file": "evidence/23c79f9808de4a579240daf6113e8265-probe-02.json",
+      "sha256": "f4d9e256873ba935564c024ae673fd7330205904c5f3b72d084990e665222fe7"
+    },
+    {
+      "file": "evidence/3f40aecb5a9446c18ad5f68fe7731065-evaluation.html",
+      "sha256": "9014f62ae4cfa5a8e258ddf0c46fe47c66b5b6c2c9da8abd9c607331bf0fb953"
+    },
+    {
+      "file": "evidence/3f40aecb5a9446c18ad5f68fe7731065-evaluation.json",
+      "sha256": "2c647e54f3177da3f29ccda0ad9a1de431e495f4a99427deae9eaf4b08ccc381"
+    },
+    {
+      "file": "evidence/60e9e0e5d13f4fba8dec3eafeed3187f-evaluation.html",
+      "sha256": "2a5d1e1e9624c63e9d6a9e39d0c5c3cb8e4902a4c86cca5c6b8ef496bafea1c9"
+    },
+    {
+      "file": "evidence/60e9e0e5d13f4fba8dec3eafeed3187f-evaluation.json",
+      "sha256": "e3a510fa140eb4b4b9bbd28925e473eb68e3ade1854d6f91be05cd05091b746d"
+    },
+    {
+      "file": "evidence/712dc29bcf614e0694c9b58e9134ef31-probe-block-03.html",
+      "sha256": "f310d9aabbcee6123416995f402aac6e220f14476cf894a3b8594c69b7e4499d"
+    },
+    {
+      "file": "evidence/712dc29bcf614e0694c9b58e9134ef31-probe-block-03.json",
+      "sha256": "0a0abc747d4470389656a07e9a7aabeefee676d09c021b76577cc5e6cd1fc3c4"
+    },
+    {
+      "file": "evidence/78055a8e1fec4006b4b18e4247da4f56-final.html",
+      "sha256": "9aa8e1245eb9d5c82b16fd1a318ba0b66fa58d8f7805587bf2e1eba7d59c9ea2"
+    },
+    {
+      "file": "evidence/78055a8e1fec4006b4b18e4247da4f56-final.json",
+      "sha256": "36bb91e301addcccd360c5ed319e00aadc9b2087eaa98d1bca886b416c1fe876"
+    },
+    {
+      "file": "evidence/7886bdbff5e0447299fbe167c5a2b686-probe-block-04-fault.html",
+      "sha256": "ad7fecf271221da14497142718a65530a605dda91c91c736ce57107923838db7"
+    },
+    {
+      "file": "evidence/7886bdbff5e0447299fbe167c5a2b686-probe-block-04-fault.json",
+      "sha256": "e681043033aac46a1d5182fdc483a4648b927d92a8d9abe2684e47d7c198717c"
+    },
+    {
+      "file": "evidence/a7521847ac034f318c4eece76d617d37-probe-block-02.html",
+      "sha256": "6a7a3478f814f9c2cf2998c9f85166ec72f538b85cc855f393662a43e63af8ee"
+    },
+    {
+      "file": "evidence/a7521847ac034f318c4eece76d617d37-probe-block-02.json",
+      "sha256": "c138ea1c8838223842be8cc935e41849c9f7a41d4596c656886df893498d695f"
+    },
+    {
+      "file": "evidence/c61c33338bdb4c8da7405a0dc5ba5276-freeze.html",
+      "sha256": "56b48b8d813876149560f5cb600b99fd5c9a1745c3829a6e9ed77e7d55101e90"
+    },
+    {
+      "file": "evidence/c61c33338bdb4c8da7405a0dc5ba5276-freeze.json",
+      "sha256": "3654c7084f6b51a2ddd76f17bdb2476646366a23cc0003ca02b200d04a385f30"
+    },
+    {
+      "file": "evidence/c7ca5fc4dfda495a9080e6d90d8ff7dc-probe-01.html",
+      "sha256": "0e17fe03a09caa3ea6c972440f0f3980d9bec531d9216d7a12f86041d7d6fd13"
+    },
+    {
+      "file": "evidence/c7ca5fc4dfda495a9080e6d90d8ff7dc-probe-01.json",
+      "sha256": "d283e25ae41ddf16bc028be6595780f685a52e91a50d77dbebe60d1a3803ded6"
+    },
+    {
+      "file": "evidence/c9436094c58f4c1d9416d14629042cb9-probe-block-04-recovery.html",
+      "sha256": "7d1efc77989a22f5f195e6fc522bd6de5a4dfa5b09132be802a8ac48bb64e645"
+    },
+    {
+      "file": "evidence/c9436094c58f4c1d9416d14629042cb9-probe-block-04-recovery.json",
+      "sha256": "d138620930409f8e7055c3c84e257bd8c42d1a6c9cedc40714fb4c45a2db5b60"
+    },
+    {
+      "file": "evidence/d4c083416fe94bac80872a8245e0c443-evaluation.html",
+      "sha256": "bcdfbfbcd177e1d0e3b49e046851265c7a2ae1ffc1712f97b64b87a8afdf9520"
+    },
+    {
+      "file": "evidence/d4c083416fe94bac80872a8245e0c443-evaluation.json",
+      "sha256": "5fd63ffc784ede91258a22da4ff037a6b290b44b020e74d5e61356b0f47e0f57"
+    },
+    {
+      "file": "evidence/fa2cdb0cf556491d805ad28f6c7ce2c9-start.html",
+      "sha256": "85603cdfe17c4b33b56f0634322df3b6663f6045e5b4fda2b885f10a70ad16aa"
+    },
+    {
+      "file": "evidence/fa2cdb0cf556491d805ad28f6c7ce2c9-start.json",
+      "sha256": "c6fb693c9b22d10f566931db714dcd175eba5b51fba03fa85308201a1e840d68"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230746.png",
+      "sha256": "2b2465c9b939d1c9a12ccad55742de3686e54d8f6cf439c030f39862965107c0"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230754.png",
+      "sha256": "bda8f69a54c8fa48ae9ea9e2f0580cd14d100971b7998fd0e93e60f2cd7d80c4"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230759.png",
+      "sha256": "670cb2e99de77a80b56bb731c692c55fa46b76e6063beb838d61727405ac3b03"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230804.png",
+      "sha256": "26d4c857ec96fc57417cc56028aebcde86ca61822534ec01846a849e66ee7ae9"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230809.png",
+      "sha256": "d9e3d62521797619a570212c1df418bb96cf7590d550e096841418028262d83d"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230815.png",
+      "sha256": "b2cd1adb29fb4acdc62147ec7fda0257d0f80982307c4e3796145b821d92b062"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230822.png",
+      "sha256": "386ccf6cd663faa2c92a60f8a0e0eb0554ba4039c25e19d929dab7af9c20eee3"
+    },
+    {
+      "file": "fault_recovery.py",
+      "sha256": "9fa8671197611858077c3b202398755daff99034ae7bc6744467bf76094d9367"
+    },
+    {
+      "file": "fault_test.py",
+      "sha256": "7857e51f976fb8748cc93639e290fe8afac48303a01cb58e6525423e948c5db2"
+    },
+    {
+      "file": "probe02_details.py",
+      "sha256": "31dc5d10364509829af8bf171132e10fe6c965c2f0630b23b208b46f04a44346"
+    },
+    {
+      "file": "report.md",
+      "sha256": "81408f059daf228d7ac3837ebfffa1935ec39bd9d308a5e22d1c35921d7253f0"
+    },
+    {
+      "file": "threshold_sweep.py",
+      "sha256": "7750d1f050f4f973ffd61754bda0e5d4d4e0a174bb5cb87fec590373b971b0c8"
+    }
+  ],
+  "runs": [
+    {
+      "file": "evidence/000e98c079594c98afc9a1aa2f03178d-probe-block-01.json",
+      "sha256": "2691c8a68a928ba1985ebc302ce5102ac3ae70d65ae70ce475c505160fa08e40",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "06",
+        "run_id": "000e98c079594c98afc9a1aa2f03178d",
+        "captured_at": "2026-10-14T14:42:22.451702+00:00",
+        "stage": "probe-block-01"
+      }
+    },
+    {
+      "file": "evidence/0035aca296944b44a643753d15e2feb8-evaluation.json",
+      "sha256": "ac2a430e5e5549f79895cfcb6c8cb6b946b197465b7b48d984b6a689231f19db",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "06",
+        "run_id": "0035aca296944b44a643753d15e2feb8",
+        "captured_at": "2026-10-14T14:51:16.558725+00:00",
+        "stage": "evaluation"
+      }
+    },
+    {
+      "file": "evidence/23c79f9808de4a579240daf6113e8265-probe-02.json",
+      "sha256": "f4d9e256873ba935564c024ae673fd7330205904c5f3b72d084990e665222fe7",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "06",
+        "run_id": "23c79f9808de4a579240daf6113e8265",
+        "captured_at": "2026-10-14T14:43:04.872789+00:00",
+        "stage": "probe-02"
+      }
+    },
+    {
+      "file": "evidence/3f40aecb5a9446c18ad5f68fe7731065-evaluation.json",
+      "sha256": "2c647e54f3177da3f29ccda0ad9a1de431e495f4a99427deae9eaf4b08ccc381",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "06",
+        "run_id": "3f40aecb5a9446c18ad5f68fe7731065",
+        "captured_at": "2026-10-14T14:54:16.431797+00:00",
+        "stage": "evaluation"
+      }
+    },
+    {
+      "file": "evidence/60e9e0e5d13f4fba8dec3eafeed3187f-evaluation.json",
+      "sha256": "e3a510fa140eb4b4b9bbd28925e473eb68e3ade1854d6f91be05cd05091b746d",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "06",
+        "run_id": "60e9e0e5d13f4fba8dec3eafeed3187f",
+        "captured_at": "2026-10-14T14:42:39.973511+00:00",
+        "stage": "evaluation"
+      }
+    },
+    {
+      "file": "evidence/712dc29bcf614e0694c9b58e9134ef31-probe-block-03.json",
+      "sha256": "0a0abc747d4470389656a07e9a7aabeefee676d09c021b76577cc5e6cd1fc3c4",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "06",
+        "run_id": "712dc29bcf614e0694c9b58e9134ef31",
+        "captured_at": "2026-10-14T14:52:58.302784+00:00",
+        "stage": "probe-block-03"
+      }
+    },
+    {
+      "file": "evidence/7886bdbff5e0447299fbe167c5a2b686-probe-block-04-fault.json",
+      "sha256": "e681043033aac46a1d5182fdc483a4648b927d92a8d9abe2684e47d7c198717c",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "06",
+        "run_id": "7886bdbff5e0447299fbe167c5a2b686",
+        "captured_at": "2026-10-14T14:53:27.720425+00:00",
+        "stage": "probe-block-04-fault"
+      }
+    },
+    {
+      "file": "evidence/a7521847ac034f318c4eece76d617d37-probe-block-02.json",
+      "sha256": "c138ea1c8838223842be8cc935e41849c9f7a41d4596c656886df893498d695f",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "06",
+        "run_id": "a7521847ac034f318c4eece76d617d37",
+        "captured_at": "2026-10-14T14:43:44.564883+00:00",
+        "stage": "probe-block-02"
+      }
+    },
+    {
+      "file": "evidence/c61c33338bdb4c8da7405a0dc5ba5276-freeze.json",
+      "sha256": "3654c7084f6b51a2ddd76f17bdb2476646366a23cc0003ca02b200d04a385f30",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "06",
+        "run_id": "c61c33338bdb4c8da7405a0dc5ba5276",
+        "captured_at": "2026-10-14T14:54:53.362672+00:00",
+        "stage": "freeze"
+      }
+    },
+    {
+      "file": "evidence/c7ca5fc4dfda495a9080e6d90d8ff7dc-probe-01.json",
+      "sha256": "d283e25ae41ddf16bc028be6595780f685a52e91a50d77dbebe60d1a3803ded6",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "06",
+        "run_id": "c7ca5fc4dfda495a9080e6d90d8ff7dc",
+        "captured_at": "2026-10-14T14:42:08.208341+00:00",
+        "stage": "probe-01"
+      }
+    },
+    {
+      "file": "evidence/c9436094c58f4c1d9416d14629042cb9-probe-block-04-recovery.json",
+      "sha256": "d138620930409f8e7055c3c84e257bd8c42d1a6c9cedc40714fb4c45a2db5b60",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "06",
+        "run_id": "c9436094c58f4c1d9416d14629042cb9",
+        "captured_at": "2026-10-14T14:53:54.820938+00:00",
+        "stage": "probe-block-04-recovery"
+      }
+    },
+    {
+      "file": "evidence/d4c083416fe94bac80872a8245e0c443-evaluation.json",
+      "sha256": "5fd63ffc784ede91258a22da4ff037a6b290b44b020e74d5e61356b0f47e0f57",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "06",
+        "run_id": "d4c083416fe94bac80872a8245e0c443",
+        "captured_at": "2026-10-14T14:55:10.347480+00:00",
+        "stage": "evaluation"
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230746.png",
+      "sha256": "2b2465c9b939d1c9a12ccad55742de3686e54d8f6cf439c030f39862965107c0"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230754.png",
+      "sha256": "bda8f69a54c8fa48ae9ea9e2f0580cd14d100971b7998fd0e93e60f2cd7d80c4"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230759.png",
+      "sha256": "670cb2e99de77a80b56bb731c692c55fa46b76e6063beb838d61727405ac3b03"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230804.png",
+      "sha256": "26d4c857ec96fc57417cc56028aebcde86ca61822534ec01846a849e66ee7ae9"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230809.png",
+      "sha256": "d9e3d62521797619a570212c1df418bb96cf7590d550e096841418028262d83d"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230815.png",
+      "sha256": "b2cd1adb29fb4acdc62147ec7fda0257d0f80982307c4e3796145b821d92b062"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 230822.png",
+      "sha256": "386ccf6cd663faa2c92a60f8a0e0eb0554ba4039c25e19d929dab7af9c20eee3"
+    }
+  ],
+  "status": "pending_teacher_screenshot_review",
+  "note": "学生生成清单不等于验收通过；教师须用包外复核记录逐张确认可见学号与运行标识。"
+}

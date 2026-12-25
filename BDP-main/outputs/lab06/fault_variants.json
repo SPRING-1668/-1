@@ -1,0 +1,58 @@
+[
+  {
+    "question": "用户每周计算量上限是多少分钟？",
+    "role": "public",
+    "refused": false,
+    "refusal_reason": null,
+    "top_cosine": 0.315,
+    "top_doc": "quota"
+  },
+  {
+    "question": "每周用户能推理计算多少分钟？",
+    "role": "public",
+    "refused": false,
+    "refusal_reason": null,
+    "top_cosine": 0.3092,
+    "top_doc": "quota"
+  },
+  {
+    "question": "CPU推理的每周上限是多长时间？",
+    "role": "public",
+    "refused": false,
+    "refusal_reason": null,
+    "top_cosine": 0.2331,
+    "top_doc": "quota"
+  },
+  {
+    "question": "每周配额多少分钟",
+    "role": "public",
+    "refused": false,
+    "refusal_reason": null,
+    "top_cosine": 0.443,
+    "top_doc": "quota"
+  },
+  {
+    "question": "推理配额分钟数",
+    "role": "public",
+    "refused": false,
+    "refusal_reason": null,
+    "top_cosine": 0.4445,
+    "top_doc": "quota"
+  },
+  {
+    "question": "每周推理能跑几分钟",
+    "role": "public",
+    "refused": false,
+    "refusal_reason": null,
+    "top_cosine": 0.2015,
+    "top_doc": "quota"
+  },
+  {
+    "question": "每周CPU时长限制多少",
+    "role": "public",
+    "refused": false,
+    "refusal_reason": null,
+    "top_cosine": 0.1807,
+    "top_doc": "quota"
+  }
+]

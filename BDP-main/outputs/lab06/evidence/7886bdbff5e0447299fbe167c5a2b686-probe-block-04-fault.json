@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "06",
+    "run_id": "7886bdbff5e0447299fbe167c5a2b686",
+    "captured_at": "2026-10-14T14:53:27.720425+00:00",
+    "stage": "probe-block-04-fault"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "import sys; sys.path.insert(0,'.'); from coursekit.intelligence import answer; r = answer('调用接口最大返回量是多少', role='public', generator='extractive'); import json; print(json.dumps(r, ensure_ascii=False, default=str))"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"question\": \"调用接口最大返回量是多少\", \"role\": \"public\", \"generator\": \"extractive\", \"refused\": true, \"refusal_reason\": \"insufficient_evidence\", \"hits\": [{\"doc_id\": \"access\", \"title\": \"数据访问分级\", \"version\": 1, \"visibility\": \"public\", \"text\": \"数据访问分级包括public公开和internal内部。先过滤调用者无权读取的资料，再检索和生成；实际生产环境必须从服务端认证结果取得身份，不能信任客户端自报role。\", \"updated_at\": \"2026-09-01T00:00:00Z\", \"status\": \"approved\", \"start\": 0, \"end\": 84, \"chunk_id\": \"access@v1:0-84\", \"score\": 0.032266458495966696, \"lexical_cosine\": 0.06128182365230824, \"primary_score\": 0.06128182365230824, \"bm25_score\": 2.009444310943189}, {\"doc_id\": \"storage\", \"title\": \"对象存储实验边界\", \"version\": 1, \"visibility\": \"public\", \"text\": \"对象存储实验使用本机Moto的S3接口模拟器。模拟器用于学习bucket、key、HTTP请求与哈希校验，不提供真实云持久性、真实计费或多地域容灾保证。\", \"updated_at\": \"2026-09-01T00:00:00Z\", \"status\": \"approved\", \"start\": 0, \"end\": 76, \"chunk_id\": \"storage@v1:0-76\", \"score\": 0.032266458495966696, \"lexical_cosine\": 0.06003477657924605, \"primary_score\": 0.06003477657924605, \"bm25_score\": 2.088349192262948}, {\"doc_id\": \"budget\", \"title\": \"推理任务预算\", \"version\": 1, \"visibility\": \"public\", \"text\": \"推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。\", \"updated_at\": \"2026-09-01T00:00:00Z\", \"status\": \"approved\", \"start\": 0, \"end\": 78, \"chunk_id\": \"budget@v1:0-78\", \"score\": 0.03225806451612903, \"lexical_cosine\": 0.06025484825180364, \"primary_score\": 0.06025484825180364, \"bm25_score\": 2.072076341414146}], \"data_version\": \"386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b\", \"index_version\": \"e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb\", \"threshold\": 0.13, \"citations\": [], \"answer\": \"当前可访问资料中没有足够依据，无法回答。\"}\n",
+  "stderr": ""
+}

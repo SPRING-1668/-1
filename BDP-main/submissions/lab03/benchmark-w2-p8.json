@@ -1,0 +1,58 @@
+{
+  "workers": 2,
+  "partitions": 8,
+  "worker_pids": {
+    "tcp://127.0.0.1:10604": 8408,
+    "tcp://127.0.0.1:6751": 11064
+  },
+  "scheduler_workers": 2,
+  "task_count": 115,
+  "partition_rows_after_shuffle": [
+    2023,
+    0,
+    14008,
+    3969,
+    0,
+    0,
+    0,
+    0
+  ],
+  "matches_duckdb": true,
+  "duckdb_seconds": 0.025002499998663552,
+  "startup_seconds": 1.3902286000011372,
+  "compute_seconds": 2.5266040000024077,
+  "total_seconds": 4.531090500000573,
+  "silver_sha256": "516b3d78aab91c1487d9a24979eaef514c5acb7309d0d82a6688a762836634dc",
+  "aggregate": [
+    {
+      "service": "assistant",
+      "requests": 14008,
+      "input_tokens": 12631850,
+      "output_tokens": 4310029,
+      "latency_ms_sum": 28448309
+    },
+    {
+      "service": "batch",
+      "requests": 2023,
+      "input_tokens": 1816567,
+      "output_tokens": 616515,
+      "latency_ms_sum": 4079006
+    },
+    {
+      "service": "search",
+      "requests": 3969,
+      "input_tokens": 3567223,
+      "output_tokens": 1219318,
+      "latency_ms_sum": 8137035
+    }
+  ],
+  "timing_note": "total includes separate partition diagnostics; do not claim linear speedup",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "03",
+    "run_id": "fcdd52ff50b3442e90af71b6691019c5",
+    "captured_at": "2026-10-14T09:15:35.453005+00:00",
+    "stage": "benchmark-w2-p8"
+  }
+}

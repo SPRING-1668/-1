@@ -1,0 +1,28 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "99",
+    "run_id": "51141f78c0a14840a7efa82656058e38",
+    "captured_at": "2026-12-23T14:02:19.470021+00:00",
+    "stage": "naive-vs-dedup"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    "e:\\Desktop\\云计算课程\\BDP-main\\.venv\\Scripts\\python.exe",
+    ".\\usage-dashboard\\src\\compare.py",
+    "--replay",
+    ".\\usage-dashboard\\work\\logs\\replay.jsonl",
+    "--dedup-db",
+    ".\\usage-dashboard\\work\\db\\dedup.db",
+    "--naive-db",
+    ".\\usage-dashboard\\work\\db\\naive.db",
+    "--out",
+    ".\\usage-dashboard\\work\\comparison.json"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n  \"log\": \"usage-dashboard\\\\work\\\\logs\\\\replay.jsonl\",\n  \"db\": \"usage-dashboard\\\\work\\\\db\\\\dedup.db\",\n  \"mode\": \"dedup\",\n  \"rows_read\": 20100,\n  \"rows_inserted\": 20000,\n  \"duplicates_ignored\": 100,\n  \"duplicates_ignored_total\": 100,\n  \"checkpoint_bytes\": 2839807,\n  \"log_bytes\": 2839807\n}\n{\n  \"log\": \"usage-dashboard\\\\work\\\\logs\\\\replay.jsonl\",\n  \"db\": \"usage-dashboard\\\\work\\\\db\\\\naive.db\",\n  \"mode\": \"naive\",\n  \"rows_read\": 20100,\n  \"rows_inserted\": 20100,\n  \"duplicates_ignored\": 0,\n  \"duplicates_ignored_total\": 0,\n  \"checkpoint_bytes\": 2839807,\n  \"log_bytes\": 2839807\n}\n\n== 服务用量对照 ==\n服务       不去重 requests  去重 requests  虚增   批处理基准  一致\nassistant           14075          14005     70       14005 是\nbatch                2066           2051     15        2051 是\nsearch               3959           3944     15        3944 是\n\n合计：不去重 20100 请求 / 18197964 tokens；去重 20000 请求 / 18101103 tokens\n虚增：100 请求 / 96861 tokens，虚增率 0.5000%\n与批处理基准逐服务一致：是\n",
+  "stderr": ""
+}

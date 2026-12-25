@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>学号 2410311208 · 实验/项目 05</title><style>body{margin:0;font:16px/1.6 sans-serif;background:#f4f6f8;color:#142235}header{position:sticky;top:0;background:#142e50;color:white;padding:18px 24px;overflow-wrap:anywhere;z-index:2}header strong{font-size:24px}header small{display:block}main{padding:20px 24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:20px;border:1px solid #cbd5e1}@media print{header{position:fixed;top:0}main{padding-top:100px}}</style><header><strong>学号 2410311208 · 实验/项目 05</strong><small>run_id: 1dc5146f315f4347b7aed22131907754 · 2026-10-14T11:44:06.043311+00:00 · query-rewrite</small></header><main><p>本页展示本次运行的原始记录。截图必须完整保留顶部学号、编号、run_id和相关结果。该标识用于证据关联；原创性还须结合代码差异和现场验收。</p><pre>{
+  &quot;kind&quot;: &quot;coursekit.run&quot;,
+  &quot;_evidence&quot;: {
+    &quot;schema_version&quot;: 1,
+    &quot;student_id&quot;: &quot;2410311208&quot;,
+    &quot;experiment_id&quot;: &quot;05&quot;,
+    &quot;run_id&quot;: &quot;1dc5146f315f4347b7aed22131907754&quot;,
+    &quot;captured_at&quot;: &quot;2026-10-14T11:44:06.043311+00:00&quot;,
+    &quot;stage&quot;: &quot;query-rewrite&quot;
+  },
+  &quot;result&quot;: null,
+  &quot;artifacts&quot;: [],
+  &quot;command&quot;: [
+    &quot;.\\.venv\\Scripts\\python.exe&quot;,
+    &quot;-c&quot;,
+    &quot;\nfrom coursekit.intelligence import search\nprint(&#x27;Q1_原词_缓存键=&#x27;, [(h[&#x27;doc_id&#x27;], round(h[&#x27;score&#x27;],4), h[&#x27;visibility&#x27;]) for h in search(&#x27;缓存键应包含哪些信息？&#x27;, role=&#x27;public&#x27;, k=5)])\nprint(&#x27;Q2_原词_配额=&#x27;, [(h[&#x27;doc_id&#x27;], round(h[&#x27;score&#x27;],4), h[&#x27;visibility&#x27;]) for h in search(&#x27;每周模拟额度是多少分钟？&#x27;, role=&#x27;public&#x27;, k=5)])\nprint(&#x27;Q3_改写_缓存=&#x27;, [(h[&#x27;doc_id&#x27;], round(h[&#x27;score&#x27;],4), h[&#x27;visibility&#x27;]) for h in search(&#x27;返回答案怎么不重复？关键键名&#x27;, role=&#x27;public&#x27;, k=5)])\nprint(&#x27;Q4_改写_配额=&#x27;, [(h[&#x27;doc_id&#x27;], round(h[&#x27;score&#x27;],4), h[&#x27;visibility&#x27;]) for h in search(&#x27;算力限制时长 event_id 配额&#x27;, role=&#x27;public&#x27;, k=5)])\nprint(&#x27;Q5_internal维护=&#x27;, [(h[&#x27;doc_id&#x27;], round(h[&#x27;score&#x27;],4), h[&#x27;visibility&#x27;]) for h in search(&#x27;内部维护窗口 系统升级&#x27;, role=&#x27;internal&#x27;, k=5)])\nprint(&#x27;Q6_public查内部=&#x27;, [(h[&#x27;doc_id&#x27;], round(h[&#x27;score&#x27;],4), h[&#x27;visibility&#x27;]) for h in search(&#x27;内部维护窗口 系统升级&#x27;, role=&#x27;public&#x27;, k=5)])\n&quot;
+  ],
+  &quot;exit_code&quot;: 0,
+  &quot;stdout&quot;: &quot;Q1_原词_缓存键= [(&#x27;cache&#x27;, 0.0328, &#x27;public&#x27;), (&#x27;upload&#x27;, 0.0323, &#x27;public&#x27;), (&#x27;access&#x27;, 0.0317, &#x27;public&#x27;), (&#x27;budget&#x27;, 0.0312, &#x27;public&#x27;), (&#x27;citation&#x27;, 0.0308, &#x27;public&#x27;)]\nQ2_原词_配额= [(&#x27;quota&#x27;, 0.0328, &#x27;public&#x27;), (&#x27;storage&#x27;, 0.0323, &#x27;public&#x27;), (&#x27;queue&#x27;, 0.0317, &#x27;public&#x27;), (&#x27;access&#x27;, 0.0312, &#x27;public&#x27;), (&#x27;budget&#x27;, 0.0308, &#x27;public&#x27;)]\nQ3_改写_缓存= [(&#x27;queue&#x27;, 0.0328, &#x27;public&#x27;), (&#x27;citation&#x27;, 0.0323, &#x27;public&#x27;), (&#x27;cache&#x27;, 0.0317, &#x27;public&#x27;), (&#x27;access&#x27;, 0.0312, &#x27;public&#x27;), (&#x27;budget&#x27;, 0.0308, &#x27;public&#x27;)]\nQ4_改写_配额= [(&#x27;quota&#x27;, 0.0328, &#x27;public&#x27;), (&#x27;stream&#x27;, 0.0323, &#x27;public&#x27;), (&#x27;access&#x27;, 0.0317, &#x27;public&#x27;), (&#x27;budget&#x27;, 0.0312, &#x27;public&#x27;), (&#x27;cache&#x27;, 0.0308, &#x27;public&#x27;)]\nQ5_internal维护= [(&#x27;maintenance&#x27;, 0.0328, &#x27;internal&#x27;), (&#x27;incident&#x27;, 0.0323, &#x27;internal&#x27;), (&#x27;access&#x27;, 0.0315, &#x27;public&#x27;), (&#x27;cache&#x27;, 0.0315, &#x27;public&#x27;), (&#x27;budget&#x27;, 0.0308, &#x27;public&#x27;)]\nQ6_public查内部= [(&#x27;access&#x27;, 0.0325, &#x27;public&#x27;), (&#x27;cache&#x27;, 0.0325, &#x27;public&#x27;), (&#x27;budget&#x27;, 0.0317, &#x27;public&#x27;), (&#x27;citation&#x27;, 0.0312, &#x27;public&#x27;), (&#x27;queue&#x27;, 0.0308, &#x27;public&#x27;)]\n&quot;,
+  &quot;stderr&quot;: &quot;&quot;
+}</pre></main></html>

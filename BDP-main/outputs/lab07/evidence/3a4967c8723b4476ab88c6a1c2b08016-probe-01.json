@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "07",
+    "run_id": "3a4967c8723b4476ab88c6a1c2b08016",
+    "captured_at": "2026-10-14T15:10:40.724066+00:00",
+    "stage": "probe-01"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from coursekit.intelligence import load_index; idx = load_index(); print('index_version:', idx['index_version']); print('mode:', idx.get('mode')); print('chunks:', len(idx.get('chunks',[])))"
+  ],
+  "exit_code": 0,
+  "stdout": "index_version: e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb\nmode: lexical\nchunks: 13\n",
+  "stderr": ""
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "06",
+    "run_id": "712dc29bcf614e0694c9b58e9134ef31",
+    "captured_at": "2026-10-14T14:52:58.302784+00:00",
+    "stage": "probe-block-03"
+  },
+  "result": null,
+  "artifacts": [
+    {
+      "file": "outputs/lab06/fault_variants.json",
+      "sha256": "718e0f489afa11b5d880e1624e5267ea5d94f64c50e469490a750eefaf3b5139",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "06",
+        "run_id": "712dc29bcf614e0694c9b58e9134ef31",
+        "captured_at": "2026-10-14T14:52:58.302784+00:00",
+        "stage": "probe-block-03"
+      }
+    }
+  ],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "import sys; sys.path.insert(0,'.'); exec(open('submissions/lab06/fault_test.py',encoding='utf-8').read())"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"question\": \"用户每周计算量上限是多少分钟？\", \"role\": \"public\", \"refused\": false, \"refusal_reason\": null, \"top_cosine\": 0.315, \"top_doc\": \"quota\"}\n{\"question\": \"每周用户能推理计算多少分钟？\", \"role\": \"public\", \"refused\": false, \"refusal_reason\": null, \"top_cosine\": 0.3092, \"top_doc\": \"quota\"}\n{\"question\": \"CPU推理的每周上限是多长时间？\", \"role\": \"public\", \"refused\": false, \"refusal_reason\": null, \"top_cosine\": 0.2331, \"top_doc\": \"quota\"}\n{\"question\": \"每周配额多少分钟\", \"role\": \"public\", \"refused\": false, \"refusal_reason\": null, \"top_cosine\": 0.443, \"top_doc\": \"quota\"}\n{\"question\": \"推理配额分钟数\", \"role\": \"public\", \"refused\": false, \"refusal_reason\": null, \"top_cosine\": 0.4445, \"top_doc\": \"quota\"}\n{\"question\": \"每周推理能跑几分钟\", \"role\": \"public\", \"refused\": false, \"refusal_reason\": null, \"top_cosine\": 0.2015, \"top_doc\": \"quota\"}\n{\"question\": \"每周CPU时长限制多少\", \"role\": \"public\", \"refused\": false, \"refusal_reason\": null, \"top_cosine\": 0.1807, \"top_doc\": \"quota\"}\n",
+  "stderr": ""
+}

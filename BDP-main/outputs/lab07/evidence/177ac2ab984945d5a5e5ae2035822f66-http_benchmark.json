@@ -1,0 +1,96 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "07",
+    "run_id": "177ac2ab984945d5a5e5ae2035822f66",
+    "captured_at": "2026-10-14T15:15:46.854228+00:00",
+    "stage": "http_benchmark"
+  },
+  "result": {
+    "requests": 20,
+    "concurrency": 1,
+    "errors": 0,
+    "error_rate": 0.0,
+    "wall_seconds": 0.5804388000033214,
+    "throughput_requests_per_second": 34.456690351998446,
+    "p50_ms": 28.229199997440446,
+    "p95_ms": 31.207735006319126,
+    "cache_hits": 18,
+    "cache_hit_rate": 0.9,
+    "server_metrics_before": {
+      "requests": 1,
+      "errors": 0,
+      "cache_hits": 0,
+      "cache_misses": 0,
+      "latency_sample_n": 1,
+      "latency_p50_ms": 26.982600000337698,
+      "latency_p95_ms": 26.982600000337698,
+      "cache_entries": 0,
+      "scope": "当前单进程，含健康检查；耗时窗口最多10000请求",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "07",
+        "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+        "captured_at": "2026-10-14T15:15:40.756220+00:00",
+        "stage": "metrics-aaa1aef3aae1"
+      },
+      "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-metrics-aaa1aef3aae1.json",
+      "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-metrics-aaa1aef3aae1.html"
+    },
+    "server_metrics_after": {
+      "requests": 22,
+      "errors": 0,
+      "cache_hits": 18,
+      "cache_misses": 2,
+      "latency_sample_n": 22,
+      "latency_p50_ms": 26.945850000629434,
+      "latency_p95_ms": 30.2751899962459,
+      "cache_entries": 2,
+      "scope": "当前单进程，含健康检查；耗时窗口最多10000请求",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "07",
+        "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+        "captured_at": "2026-10-14T15:15:40.756220+00:00",
+        "stage": "metrics-0110dcbed099"
+      },
+      "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-metrics-0110dcbed099.json",
+      "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-metrics-0110dcbed099.html"
+    },
+    "health": {
+      "status": "ready",
+      "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+      "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+      "authentication": "simulated_role_loopback_only",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "07",
+        "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+        "captured_at": "2026-10-14T15:15:40.756220+00:00",
+        "stage": "health-8d5a22425955"
+      },
+      "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-health-8d5a22425955.json",
+      "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-health-8d5a22425955.html"
+    },
+    "limitations": "串行本机HTTP测量，不是最大承载量；摘录服务耗时不是LLM推理耗时。"
+  },
+  "artifacts": [
+    {
+      "file": "outputs/lab07/load_test.json",
+      "sha256": "a7141475a29af8883eb8a969ad5290407c8a74bc015534240fa36badf4ccaf89",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "07",
+        "run_id": "177ac2ab984945d5a5e5ae2035822f66",
+        "captured_at": "2026-10-14T15:15:46.854228+00:00",
+        "stage": "load_test"
+      }
+    }
+  ]
+}

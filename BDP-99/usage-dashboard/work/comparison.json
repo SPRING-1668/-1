@@ -1,0 +1,11 @@
+{
+  "requests_naive": 20100,
+  "requests_dedup": 20000,
+  "requests_overcounted": 100,
+  "tokens_naive": 18197964,
+  "tokens_dedup": 18101103,
+  "tokens_overcounted": 96861,
+  "overcount_rate": 0.005,
+  "matches_batch_reference": true,
+  "mismatched_services": []
+}

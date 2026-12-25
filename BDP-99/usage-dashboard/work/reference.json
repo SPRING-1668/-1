@@ -1,0 +1,74 @@
+{
+  "normal": {
+    "path": "usage-dashboard\\work\\logs\\normal.jsonl",
+    "rows": 20000,
+    "unique_events": 20000,
+    "duplicates": 0,
+    "raw_by_service": {
+      "assistant": {
+        "requests": 14005,
+        "tokens": 12661020
+      },
+      "batch": {
+        "requests": 2051,
+        "tokens": 1854018
+      },
+      "search": {
+        "requests": 3944,
+        "tokens": 3586065
+      }
+    },
+    "dedup_by_service": {
+      "assistant": {
+        "requests": 14005,
+        "tokens": 12661020
+      },
+      "batch": {
+        "requests": 2051,
+        "tokens": 1854018
+      },
+      "search": {
+        "requests": 3944,
+        "tokens": 3586065
+      }
+    }
+  },
+  "replay": {
+    "path": "usage-dashboard\\work\\logs\\replay.jsonl",
+    "rows": 20100,
+    "unique_events": 20000,
+    "duplicates": 100,
+    "raw_by_service": {
+      "assistant": {
+        "requests": 14075,
+        "tokens": 12726986
+      },
+      "batch": {
+        "requests": 2066,
+        "tokens": 1868751
+      },
+      "search": {
+        "requests": 3959,
+        "tokens": 3602227
+      }
+    },
+    "dedup_by_service": {
+      "assistant": {
+        "requests": 14005,
+        "tokens": 12661020
+      },
+      "batch": {
+        "requests": 2051,
+        "tokens": 1854018
+      },
+      "search": {
+        "requests": 3944,
+        "tokens": 3586065
+      }
+    }
+  },
+  "delta": {
+    "requests": 100,
+    "tokens": 96861
+  }
+}

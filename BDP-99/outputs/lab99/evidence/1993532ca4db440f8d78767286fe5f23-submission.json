@@ -1,0 +1,19 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "99",
+    "run_id": "1993532ca4db440f8d78767286fe5f23",
+    "captured_at": "2026-12-23T14:29:23.129590+00:00",
+    "stage": "submission"
+  },
+  "result": {
+    "manifest": "E:\\Desktop\\云计算课程\\BDP-99\\提交\\课程大作业99_2410311208_李天乐\\submission-manifest.json",
+    "sha256": "13809c4ce746bc72b70394d0bb70cf12b30c4c45a1c0651bff706a01dcf31a6d",
+    "student_id": "2410311208",
+    "experiment_id": "99",
+    "status": "pending_teacher_screenshot_review"
+  },
+  "artifacts": []
+}

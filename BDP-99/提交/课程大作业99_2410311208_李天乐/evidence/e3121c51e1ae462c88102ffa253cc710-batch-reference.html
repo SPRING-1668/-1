@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>学号 2410311208 · 实验/项目 99</title><style>body{margin:0;font:16px/1.6 sans-serif;background:#f4f6f8;color:#142235}header{position:sticky;top:0;background:#142e50;color:white;padding:18px 24px;overflow-wrap:anywhere;z-index:2}header strong{font-size:24px}header small{display:block}main{padding:20px 24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:20px;border:1px solid #cbd5e1}@media print{header{position:fixed;top:0}main{padding-top:100px}}</style><header><strong>学号 2410311208 · 实验/项目 99</strong><small>run_id: e3121c51e1ae462c88102ffa253cc710 · 2026-12-23T14:01:57.547070+00:00 · batch-reference</small></header><main><p>本页展示本次运行的原始记录。截图必须完整保留顶部学号、编号、run_id和相关结果。本项目由教师核对项目文件与运行结果，无需现场答辩。</p><pre>{
+  &quot;kind&quot;: &quot;coursekit.run&quot;,
+  &quot;_evidence&quot;: {
+    &quot;schema_version&quot;: 1,
+    &quot;student_id&quot;: &quot;2410311208&quot;,
+    &quot;experiment_id&quot;: &quot;99&quot;,
+    &quot;run_id&quot;: &quot;e3121c51e1ae462c88102ffa253cc710&quot;,
+    &quot;captured_at&quot;: &quot;2026-12-23T14:01:57.547070+00:00&quot;,
+    &quot;stage&quot;: &quot;batch-reference&quot;
+  },
+  &quot;result&quot;: null,
+  &quot;artifacts&quot;: [],
+  &quot;command&quot;: [
+    &quot;e:\\Desktop\\云计算课程\\BDP-main\\.venv\\Scripts\\python.exe&quot;,
+    &quot;.\\usage-dashboard\\src\\batch_reference.py&quot;,
+    &quot;--normal&quot;,
+    &quot;.\\usage-dashboard\\work\\logs\\normal.jsonl&quot;,
+    &quot;--replay&quot;,
+    &quot;.\\usage-dashboard\\work\\logs\\replay.jsonl&quot;,
+    &quot;--out&quot;,
+    &quot;.\\usage-dashboard\\work\\reference.json&quot;
+  ],
+  &quot;exit_code&quot;: 0,
+  &quot;stdout&quot;: &quot;== 批处理基准（纯 Python 全表扫描）==\nnormal.jsonl: 20000 条，去重后 20000 个事件\nreplay.jsonl: 20100 条，去重后 20000 个事件，重发 100 条\n\n服务        去重 requests   去重 tokens   不去重 requests   不去重 tokens   重发条数\nassistant         14005      12661020           14075       12726986          70\nbatch              2051       1854018            2066        1868751          15\nsearch             3944       3586065            3959        3602227          15\n\n不去重比去重多记 100 次请求、96861 个 input token\n\n== 前 5 条逐行核对（replay.jsonl）==\n   1. evt-00000000  search       673 tokens  累计 673\n   2. evt-00000001  assistant    499 tokens  累计 1172\n   3. evt-00000002  assistant   1776 tokens  累计 2948\n   4. evt-00000003  assistant   1409 tokens  累计 4357\n   5. evt-00000004  assistant     42 tokens  累计 4399\n写入 usage-dashboard\\work\\reference.json\n&quot;,
+  &quot;stderr&quot;: &quot;&quot;
+}</pre></main></html>

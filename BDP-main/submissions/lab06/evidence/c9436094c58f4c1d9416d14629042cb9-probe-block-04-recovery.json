@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "06",
+    "run_id": "c9436094c58f4c1d9416d14629042cb9",
+    "captured_at": "2026-10-14T14:53:54.820938+00:00",
+    "stage": "probe-block-04-recovery"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab06\\fault_recovery.py"
+  ],
+  "exit_code": 0,
+  "stdout": "t=0.06: refused=False reason=None top_doc=access top_cos=0.0613\nt=0.07: refused=True reason=insufficient_evidence top_doc=access top_cos=0.0613\nt=0.08: refused=True reason=insufficient_evidence top_doc=access top_cos=0.0613\n",
+  "stderr": ""
+}

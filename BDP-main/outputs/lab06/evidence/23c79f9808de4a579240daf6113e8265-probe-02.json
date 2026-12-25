@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "06",
+    "run_id": "23c79f9808de4a579240daf6113e8265",
+    "captured_at": "2026-10-14T14:43:04.872789+00:00",
+    "stage": "probe-02"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab06\\probe02_details.py"
+  ],
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"E:\\Desktop\\云计算课程\\BDP-main\\submissions\\lab06\\probe02_details.py\", line 1, in <module>\n    from coursekit.common import read_json, OUT\nModuleNotFoundError: No module named 'coursekit'\n"
+}

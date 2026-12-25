@@ -1,0 +1,12 @@
+{
+  "file": "outputs/lab06/fault_variants.json",
+  "sha256": "718e0f489afa11b5d880e1624e5267ea5d94f64c50e469490a750eefaf3b5139",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "06",
+    "run_id": "712dc29bcf614e0694c9b58e9134ef31",
+    "captured_at": "2026-10-14T14:52:58.302784+00:00",
+    "stage": "probe-block-03"
+  }
+}

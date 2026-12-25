@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "02",
+    "run_id": "20dadf463f304df5b62a8fe7915ad80f",
+    "captured_at": "2026-10-14T09:01:55.461394+00:00",
+    "stage": "probe-02"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "import pyarrow.parquet as p; f=p.ParquetFile('data/silver/events.parquet'); print('=== SCHEMA ==='); print(f.schema); print('=== METADATA ==='); print('rows=',f.metadata.num_rows,'row_groups=',f.num_row_groups)"
+  ],
+  "exit_code": 0,
+  "stdout": "=== SCHEMA ===\n<pyarrow._parquet.ParquetSchema object at 0x000002354CBBF240>\nrequired group field_id=-1 schema {\n  optional binary field_id=-1 event_id (String);\n  optional binary field_id=-1 event_time (String);\n  optional binary field_id=-1 service (String);\n  optional binary field_id=-1 model (String);\n  optional int64 field_id=-1 input_tokens;\n  optional int64 field_id=-1 output_tokens;\n  optional int64 field_id=-1 latency_ms;\n  optional binary field_id=-1 status (String);\n}\n\n=== METADATA ===\nrows= 20000 row_groups= 5\n",
+  "stderr": ""
+}

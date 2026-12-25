@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "05",
+    "run_id": "7200cbc469a44a489c50273d0eb3c1a4",
+    "captured_at": "2026-10-14T11:40:03.510273+00:00",
+    "stage": "probe-04"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from coursekit.intelligence import terms; print(terms('算力配额 CPU event_id'))"
+  ],
+  "exit_code": 0,
+  "stdout": "['算力', '力配', '配额', 'cpu', 'event_id']\n",
+  "stderr": ""
+}

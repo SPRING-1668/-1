@@ -1,0 +1,92 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "07",
+    "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+    "captured_at": "2026-10-14T15:15:40.756220+00:00",
+    "stage": "ask-ed38248ec3d8"
+  },
+  "result": {
+    "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+    "role": "public",
+    "generator": "extractive",
+    "refused": false,
+    "refusal_reason": null,
+    "hits": [
+      {
+        "doc_id": "quota",
+        "title": "模拟服务用户配额",
+        "version": 2,
+        "visibility": "public",
+        "text": "模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+        "updated_at": "2026-09-01T00:00:00Z",
+        "status": "approved",
+        "start": 0,
+        "end": 54,
+        "chunk_id": "quota@v2:0-54",
+        "score": 0.03278688524590164,
+        "lexical_cosine": 0.6276377658330587,
+        "primary_score": 0.6276377658330587,
+        "bm25_score": 26.9529627998667
+      },
+      {
+        "doc_id": "queue",
+        "title": "离线批任务队列",
+        "version": 1,
+        "visibility": "public",
+        "text": "模拟服务的离线批任务队列每天凌晨两点处理。提交后返回job_id。查询任务状态使用job_id，失败任务仅可重试两次，重试必须复用同一任务标识以避免重复计费。",
+        "updated_at": "2026-09-01T00:00:00Z",
+        "status": "approved",
+        "start": 0,
+        "end": 79,
+        "chunk_id": "queue@v1:0-79",
+        "score": 0.03225806451612903,
+        "lexical_cosine": 0.078148962625148,
+        "primary_score": 0.078148962625148,
+        "bm25_score": 5.292971566794149
+      },
+      {
+        "doc_id": "budget",
+        "title": "推理任务预算",
+        "version": 1,
+        "visibility": "public",
+        "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+        "updated_at": "2026-09-01T00:00:00Z",
+        "status": "approved",
+        "start": 0,
+        "end": 78,
+        "chunk_id": "budget@v1:0-78",
+        "score": 0.03149801587301587,
+        "lexical_cosine": 0.0591222356246225,
+        "primary_score": 0.0591222356246225,
+        "bm25_score": 2.2352048534852025
+      }
+    ],
+    "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+    "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+    "threshold": 0.13,
+    "citations": [
+      {
+        "doc_id": "quota",
+        "version": 2,
+        "chunk_id": "quota@v2:0-54"
+      }
+    ],
+    "answer": "证据摘录（非大语言模型）：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有120分钟CPU推理时间。配额在周一零点重置，超出配额的任务进入等待队列。",
+    "citation_exists": true,
+    "cache_hit": true,
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311208",
+      "experiment_id": "07",
+      "run_id": "bc0093896f6f44cc85b4c0651e769c1f",
+      "captured_at": "2026-10-14T15:15:40.756220+00:00",
+      "stage": "ask-ed38248ec3d8"
+    },
+    "evidence_json_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-ed38248ec3d8.json",
+    "evidence_html_url": "/evidence-files/bc0093896f6f44cc85b4c0651e769c1f-ask-ed38248ec3d8.html"
+  },
+  "artifacts": []
+}

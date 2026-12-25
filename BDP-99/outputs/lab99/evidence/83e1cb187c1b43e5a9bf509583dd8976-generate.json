@@ -1,0 +1,22 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "99",
+    "run_id": "83e1cb187c1b43e5a9bf509583dd8976",
+    "captured_at": "2026-12-23T14:01:49.701964+00:00",
+    "stage": "generate"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    "e:\\Desktop\\云计算课程\\BDP-main\\.venv\\Scripts\\python.exe",
+    ".\\99. 课程大作业\\附件\\生成样例日志.py",
+    "--out",
+    ".\\usage-dashboard\\work\\logs"
+  ],
+  "exit_code": 0,
+  "stdout": "usage-dashboard\\work\\logs\\normal.jsonl　20000 条原始事件\nusage-dashboard\\work\\logs\\replay.jsonl　相同事件，末尾另有 100 条原样重发\n",
+  "stderr": ""
+}

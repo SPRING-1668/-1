@@ -1,0 +1,18 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "06",
+    "run_id": "e7200b8909a940348b21166b62fe881f",
+    "captured_at": "2026-10-14T15:05:31.901662+00:00",
+    "stage": "failed-submission-manifest"
+  },
+  "result": {
+    "passed": false,
+    "error": "ValueError: 缺少提交文件：submissions/lab06/report.md"
+  },
+  "artifacts": [],
+  "stderr": "Traceback (most recent call last):\n  File \"E:\\Desktop\\云计算课程\\BDP-main\\coursekit\\__main__.py\", line 84, in main\n    emit(args.lab, 'submission', build_submission(args.directory, args.lab, args.report))\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Desktop\\云计算课程\\BDP-main\\coursekit\\evidence.py\", line 175, in build_submission\n    runs, screenshots = _validate_content(root, files, report, student, lab)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Desktop\\云计算课程\\BDP-main\\coursekit\\evidence.py\", line 120, in _validate_content\n    report_path = _inside(root, report)\n                  ^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\Desktop\\云计算课程\\BDP-main\\coursekit\\evidence.py\", line 94, in _inside\n    raise ValueError(f'缺少提交文件：{relative}')\nValueError: 缺少提交文件：submissions/lab06/report.md\n",
+  "exit_code": 1
+}

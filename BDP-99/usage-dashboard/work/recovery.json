@@ -1,0 +1,110 @@
+{
+  "baseline": {
+    "rows": 20000,
+    "checkpoint_bytes": 2839807,
+    "duplicates_ignored": 100,
+    "by_service": {
+      "assistant": {
+        "requests": 14005,
+        "tokens": 12661020
+      },
+      "batch": {
+        "requests": 2051,
+        "tokens": 1854018
+      },
+      "search": {
+        "requests": 3944,
+        "tokens": 3586065
+      }
+    }
+  },
+  "after_failure": {
+    "rows": 7895,
+    "checkpoint_bytes": 1115342,
+    "duplicates_ignored": 0,
+    "by_service": {
+      "assistant": {
+        "requests": 5497,
+        "tokens": 4979418
+      },
+      "batch": {
+        "requests": 847,
+        "tokens": 787735
+      },
+      "search": {
+        "requests": 1551,
+        "tokens": 1402610
+      }
+    }
+  },
+  "after_resume": {
+    "rows": 20000,
+    "checkpoint_bytes": 2839807,
+    "duplicates_ignored": 100,
+    "by_service": {
+      "assistant": {
+        "requests": 14005,
+        "tokens": 12661020
+      },
+      "batch": {
+        "requests": 2051,
+        "tokens": 1854018
+      },
+      "search": {
+        "requests": 3944,
+        "tokens": 3586065
+      }
+    }
+  },
+  "after_replay": {
+    "rows": 20000,
+    "checkpoint_bytes": 2839807,
+    "duplicates_ignored": 200,
+    "by_service": {
+      "assistant": {
+        "requests": 14005,
+        "tokens": 12661020
+      },
+      "batch": {
+        "requests": 2051,
+        "tokens": 1854018
+      },
+      "search": {
+        "requests": 3944,
+        "tokens": 3586065
+      }
+    }
+  },
+  "replayed_rows": 100,
+  "checks": [
+    {
+      "item": "中断后事务已回滚（行数少于 8000 且等于整批提交量）",
+      "passed": true
+    },
+    {
+      "item": "中断时 checkpoint 未越过已提交位置",
+      "passed": true
+    },
+    {
+      "item": "续跑后行数与基准库一致",
+      "passed": true
+    },
+    {
+      "item": "续跑后各服务用量与基准库一致",
+      "passed": true
+    },
+    {
+      "item": "重放事件一条未新增",
+      "passed": true
+    },
+    {
+      "item": "重放事件全部记为忽略",
+      "passed": true
+    },
+    {
+      "item": "重放后 checkpoint 前进到文件末尾",
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

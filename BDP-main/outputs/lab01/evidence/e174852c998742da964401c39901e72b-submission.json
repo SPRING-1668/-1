@@ -1,0 +1,19 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "01",
+    "run_id": "e174852c998742da964401c39901e72b",
+    "captured_at": "2026-12-23T13:38:17.997386+00:00",
+    "stage": "submission"
+  },
+  "result": {
+    "manifest": "E:\\Desktop\\云计算课程\\BDP-main\\submissions\\lab01\\submission-manifest.json",
+    "sha256": "0752394e4c0b6ea0627efbfddd21b151d7b867802e700377f1f59628953decad",
+    "student_id": "2410311208",
+    "experiment_id": "01",
+    "status": "pending_teacher_screenshot_review"
+  },
+  "artifacts": []
+}

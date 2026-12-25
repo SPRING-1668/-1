@@ -1,0 +1,16 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "03",
+    "run_id": "51fd71ab9aaf4fb7a83b5c4ad73f2f82",
+    "captured_at": "2026-10-14T09:17:43.264361+00:00",
+    "stage": "check_error_extension"
+  },
+  "result": null,
+  "artifacts": [],
+  "exit_code": 0,
+  "stdout": "ERROR_EXTENSION_PASS {'total_errors': 800}\n",
+  "stderr": ""
+}

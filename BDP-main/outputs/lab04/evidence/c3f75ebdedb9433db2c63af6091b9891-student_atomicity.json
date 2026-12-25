@@ -1,0 +1,29 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "04",
+    "run_id": "c3f75ebdedb9433db2c63af6091b9891",
+    "captured_at": "2026-10-14T09:36:28.166185+00:00",
+    "stage": "student_atomicity"
+  },
+  "result": null,
+  "artifacts": [
+    {
+      "file": "outputs/lab04/student-atomicity-early.json",
+      "sha256": "6e44b470e37ab9197da514e66af7b1eb802aa62fcc483758206f3db7431257fd",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "04",
+        "run_id": "c3f75ebdedb9433db2c63af6091b9891",
+        "captured_at": "2026-10-14T09:36:28.166185+00:00",
+        "stage": "student_atomicity"
+      }
+    }
+  ],
+  "exit_code": 0,
+  "stdout": "{\n  \"commit_early\": true,\n  \"rows_after_failure\": 1,\n  \"offset_after_failure\": 0,\n  \"atomic_contract_passed\": false,\n  \"final_rows\": 1,\n  \"final_offset\": 1,\n  \"_evidence\": {\n    \"schema_version\": 1,\n    \"student_id\": \"2410311208\",\n    \"experiment_id\": \"04\",\n    \"run_id\": \"c3f75ebdedb9433db2c63af6091b9891\",\n    \"captured_at\": \"2026-10-14T09:36:28.166185+00:00\",\n    \"stage\": \"student-atomicity-early\"\n  }\n}\n",
+  "stderr": ""
+}

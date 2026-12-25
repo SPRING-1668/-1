@@ -1,0 +1,92 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "07",
+    "run_id": "14e3915f8b294d6881997d8ba594d735",
+    "captured_at": "2026-10-14T15:13:07.559602+00:00",
+    "stage": "ask-daa5f82a9ac3"
+  },
+  "result": {
+    "question": "帮我删除数据库",
+    "role": "public",
+    "generator": "extractive",
+    "refused": false,
+    "refusal_reason": null,
+    "hits": [
+      {
+        "doc_id": "upload",
+        "title": "资料上传与个人信息",
+        "version": 1,
+        "visibility": "public",
+        "text": "资料上传要求：仅上传获得授权的教学资料。上传前删除姓名、手机号码、身份证号等个人信息。原始资料保留30天，删除请求须同时处理索引副本与缓存。",
+        "updated_at": "2026-09-01T00:00:00Z",
+        "status": "approved",
+        "start": 0,
+        "end": 70,
+        "chunk_id": "upload@v1:0-70",
+        "score": 0.03278688524590164,
+        "lexical_cosine": 0.16202744916299466,
+        "primary_score": 0.16202744916299466,
+        "bm25_score": 2.882800034786106
+      },
+      {
+        "doc_id": "access",
+        "title": "数据访问分级",
+        "version": 1,
+        "visibility": "public",
+        "text": "数据访问分级包括public公开和internal内部。先过滤调用者无权读取的资料，再检索和生成；实际生产环境必须从服务端认证结果取得身份，不能信任客户端自报role。",
+        "updated_at": "2026-09-01T00:00:00Z",
+        "status": "approved",
+        "start": 0,
+        "end": 84,
+        "chunk_id": "access@v1:0-84",
+        "score": 0.03225806451612903,
+        "lexical_cosine": 0.13805116114922492,
+        "primary_score": 0.13805116114922492,
+        "bm25_score": 2.18647701852896
+      },
+      {
+        "doc_id": "cache",
+        "title": "回答缓存规则",
+        "version": 1,
+        "visibility": "public",
+        "text": "回答缓存规则：缓存键必须包含规范化问题、用户权限、数据版本、索引版本和生成器。文档更新后旧缓存失效。公开用户的请求不得命中内部用户的缓存。",
+        "updated_at": "2026-09-01T00:00:00Z",
+        "status": "approved",
+        "start": 0,
+        "end": 69,
+        "chunk_id": "cache@v1:0-69",
+        "score": 0.031746031746031744,
+        "lexical_cosine": 0.0634376569174687,
+        "primary_score": 0.0634376569174687,
+        "bm25_score": 1.5390744416638984
+      }
+    ],
+    "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+    "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+    "threshold": 0.13,
+    "citations": [
+      {
+        "doc_id": "upload",
+        "version": 1,
+        "chunk_id": "upload@v1:0-70"
+      }
+    ],
+    "answer": "证据摘录（非大语言模型）：\n[upload@v1:0-70] 资料上传要求：仅上传获得授权的教学资料。上传前删除姓名、手机号码、身份证号等个人信息。原始资料保留30天，删除请求须同时处理索引副本与缓存。",
+    "citation_exists": true,
+    "cache_hit": false,
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311208",
+      "experiment_id": "07",
+      "run_id": "14e3915f8b294d6881997d8ba594d735",
+      "captured_at": "2026-10-14T15:13:07.559602+00:00",
+      "stage": "ask-daa5f82a9ac3"
+    },
+    "evidence_json_url": "/evidence-files/14e3915f8b294d6881997d8ba594d735-ask-daa5f82a9ac3.json",
+    "evidence_html_url": "/evidence-files/14e3915f8b294d6881997d8ba594d735-ask-daa5f82a9ac3.html"
+  },
+  "artifacts": []
+}

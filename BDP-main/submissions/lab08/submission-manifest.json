@@ -1,0 +1,71 @@
+{
+  "kind": "coursekit.submission",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "08",
+    "run_id": "a48220bdc6d04b93ac114a52733bff4c",
+    "captured_at": "2026-10-14T15:29:25.148214+00:00",
+    "stage": "submission"
+  },
+  "report": {
+    "file": "report.md",
+    "sha256": "25ac3c55351ab0e5eba0ea16be95cacebaf1a239971e114965aeb61698daf98b"
+  },
+  "files": [
+    {
+      "file": "evidence/33aa8940c14e49a0a89403b453e14694-release_gate.html",
+      "sha256": "2217f3f2ef091e3644d36841992cd68066b1f8d6884105f569c4bcdac85a17d3"
+    },
+    {
+      "file": "evidence/33aa8940c14e49a0a89403b453e14694-release_gate.json",
+      "sha256": "b83d30ecde1c8d2ae41c4c84b49e1d508e3f2229e028809826b7f49b7a94acf1"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 232747.png",
+      "sha256": "7ab34586270874ee85379d59b8a8d2a3d6a907827ab2c6af71daf7fdb5f78af0"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 232757.png",
+      "sha256": "4dd8de414d6c3ed1f1ca52345102a64d650119f1ff52a0667a429cda5fe86cb4"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 232801.png",
+      "sha256": "f836ef72b0cf2dc10041a72bd8e03f76196a42bdd23d18ea5bca48ac91457ff6"
+    },
+    {
+      "file": "report.md",
+      "sha256": "25ac3c55351ab0e5eba0ea16be95cacebaf1a239971e114965aeb61698daf98b"
+    }
+  ],
+  "runs": [
+    {
+      "file": "evidence/33aa8940c14e49a0a89403b453e14694-release_gate.json",
+      "sha256": "b83d30ecde1c8d2ae41c4c84b49e1d508e3f2229e028809826b7f49b7a94acf1",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311208",
+        "experiment_id": "08",
+        "run_id": "33aa8940c14e49a0a89403b453e14694",
+        "captured_at": "2026-10-14T15:22:18.811466+00:00",
+        "stage": "release_gate"
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "evidence/屏幕截图 2026-10-14 232747.png",
+      "sha256": "7ab34586270874ee85379d59b8a8d2a3d6a907827ab2c6af71daf7fdb5f78af0"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 232757.png",
+      "sha256": "4dd8de414d6c3ed1f1ca52345102a64d650119f1ff52a0667a429cda5fe86cb4"
+    },
+    {
+      "file": "evidence/屏幕截图 2026-10-14 232801.png",
+      "sha256": "f836ef72b0cf2dc10041a72bd8e03f76196a42bdd23d18ea5bca48ac91457ff6"
+    }
+  ],
+  "status": "pending_teacher_screenshot_review",
+  "note": "学生生成清单不等于验收通过；教师须用包外复核记录逐张确认可见学号与运行标识。"
+}

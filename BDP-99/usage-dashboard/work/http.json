@@ -1,0 +1,31 @@
+{
+  "full_scan_ms_median": 132.28,
+  "query_p50_ms": 22.79,
+  "query_p95_ms": 25.63,
+  "query_max_ms": 94.8,
+  "rounds": 200,
+  "speedup_vs_full_scan": 5.2,
+  "dashboard": {
+    "total_requests": 20000,
+    "total_tokens": 18101103,
+    "duplicates_ignored": 100,
+    "checkpoint_bytes": 2839807,
+    "services": [
+      {
+        "service": "assistant",
+        "requests": 14005,
+        "tokens": 12661020
+      },
+      {
+        "service": "batch",
+        "requests": 2051,
+        "tokens": 1854018
+      },
+      {
+        "service": "search",
+        "requests": 3944,
+        "tokens": 3586065
+      }
+    ]
+  }
+}

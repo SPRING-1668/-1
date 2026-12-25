@@ -1,0 +1,12 @@
+{
+  "file": "outputs/lab02/quarantine.json",
+  "sha256": "edd0e32908a941403e2211c2ddecd5e02839eeb989560614956fb566877464b8",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "02",
+    "run_id": "60a55e0f7ef84c3ca230b1bae2f04ec8",
+    "captured_at": "2026-10-14T09:01:20.343218+00:00",
+    "stage": "quarantine"
+  }
+}

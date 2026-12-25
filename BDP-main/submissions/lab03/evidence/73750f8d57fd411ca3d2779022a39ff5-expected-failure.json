@@ -1,0 +1,26 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "03",
+    "run_id": "73750f8d57fd411ca3d2779022a39ff5",
+    "captured_at": "2026-10-14T09:15:32.912245+00:00",
+    "stage": "expected-failure"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-m",
+    "coursekit",
+    "lab03",
+    "--workers",
+    "0",
+    "--partitions",
+    "8"
+  ],
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "{\n  \"passed\": false,\n  \"error\": \"ValueError: Teaching limits: 1-4 workers, 1-64 partitions.\",\n  \"_evidence\": {\n    \"schema_version\": 1,\n    \"student_id\": \"2410311208\",\n    \"experiment_id\": \"03\",\n    \"run_id\": \"c272ec929c8b43009686468b8471fb91\",\n    \"captured_at\": \"2026-10-14T09:15:33.117453+00:00\",\n    \"stage\": \"failed-lab03\"\n  },\n  \"evidence_json\": \"E:\\\\Desktop\\\\云计算课程\\\\BDP-main\\\\outputs\\\\lab03\\\\evidence\\\\c272ec929c8b43009686468b8471fb91-failed-lab03.json\",\n  \"evidence_html\": \"E:\\\\Desktop\\\\云计算课程\\\\BDP-main\\\\outputs\\\\lab03\\\\evidence\\\\c272ec929c8b43009686468b8471fb91-failed-lab03.html\"\n}\n"
+}

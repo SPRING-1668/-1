@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "05",
+    "run_id": "d48a911a0f6847bd9f0aa76d6a97d124",
+    "captured_at": "2026-10-14T11:40:05.041471+00:00",
+    "stage": "probe-06"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from coursekit.intelligence import search; print('public',[(h['doc_id'],h['visibility']) for h in search('内部维护窗口',role='public',k=20)]); print('internal',[(h['doc_id'],h['visibility']) for h in search('内部维护窗口',role='internal',k=3)])"
+  ],
+  "exit_code": 0,
+  "stdout": "public [('access', 'public'), ('cache', 'public'), ('budget', 'public'), ('citation', 'public'), ('queue', 'public'), ('quota', 'public'), ('release', 'public'), ('retention', 'public'), ('storage', 'public'), ('stream', 'public'), ('upload', 'public')]\ninternal [('maintenance', 'internal'), ('incident', 'internal'), ('access', 'public')]\n",
+  "stderr": ""
+}

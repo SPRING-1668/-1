@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "07",
+    "run_id": "ffe9b5409c49432c97f2a6144b045ebd",
+    "captured_at": "2026-10-14T15:12:13.224454+00:00",
+    "stage": "probe-02"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from coursekit.service import cache_key; print(cache_key('配额','public','d1','i1')); print(cache_key('配额','internal','d1','i1')); print(cache_key('配额','public','d2','i1'))"
+  ],
+  "exit_code": 0,
+  "stdout": "23598121c4ec6fb523ed6a8cfd880c1b46faee49c06c2617c4f64db199308d40\n884d8e6adfe9d0e48e4bdac8f704e159ee01f830704aa93060e6aac1987d6e20\ndd8b442a314cdd7d82dd93c74c44bf0a8eb0df0ce9a74a6f290182f263b5bf0f\n",
+  "stderr": ""
+}

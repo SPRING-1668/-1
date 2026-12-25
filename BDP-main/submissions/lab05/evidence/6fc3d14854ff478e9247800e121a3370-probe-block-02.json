@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "05",
+    "run_id": "6fc3d14854ff478e9247800e121a3370",
+    "captured_at": "2026-10-14T11:43:23.215936+00:00",
+    "stage": "probe-block-02"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "\nfrom pathlib import Path\nfrom tempfile import TemporaryDirectory\nfrom coursekit.intelligence import SOURCE, build_index, validate_index, StaleIndexError\nwith TemporaryDirectory(prefix='bdp05-') as folder:\n    source = Path(folder) / 'documents.jsonl'\n    target = Path(folder) / 'index.json'\n    source.write_bytes(SOURCE.read_bytes())\n    old = build_index(source, target)\n    source.write_text(source.read_text(encoding='utf-8') + '\\n', encoding='utf-8')\n    try:\n        validate_index(source, target)\n    except StaleIndexError as error:\n        print('EXPECTED_FAILURE', error)\n    new = build_index(source, target)\n    print('version_changed=', old['index_version'] != new['index_version'])\n"
+  ],
+  "exit_code": 0,
+  "stdout": "EXPECTED_FAILURE 源文档已变化，旧索引拒绝服务；重新运行 lab05\nversion_changed= True\n",
+  "stderr": ""
+}

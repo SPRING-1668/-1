@@ -1,0 +1,200 @@
+{
+  "created_at": "2026-10-14T15:22:20.516795+00:00",
+  "release_ready": true,
+  "serving_generator": "extractive",
+  "passed_checks": 8,
+  "total_checks": 8,
+  "checks": [
+    {
+      "name": "identity_evidence",
+      "passed": true,
+      "evidence": {
+        "student_id": "2410311208",
+        "reports": [
+          {
+            "report": "lab01\\storage.json",
+            "sha256": "ec82c15d5d28dd84f57418a0abcb0c62bd8c0801cbcc5cc165257e911c6452bc",
+            "student_id": "2410311208",
+            "experiment_id": "01",
+            "run_id": "d434676f082546739e5b7a0b10e2712f"
+          },
+          {
+            "report": "lab02\\quality.json",
+            "sha256": "9e8baba05223bf88817c0a044ec977428752a18ffd088199a13ef093db30ff7d",
+            "student_id": "2410311208",
+            "experiment_id": "02",
+            "run_id": "60a55e0f7ef84c3ca230b1bae2f04ec8"
+          },
+          {
+            "report": "lab03\\benchmark.json",
+            "sha256": "280bdff0490f7b888dd1e67b404136d3dcb5455ae08702d647c83370dad9ec52",
+            "student_id": "2410311208",
+            "experiment_id": "03",
+            "run_id": "fcdd52ff50b3442e90af71b6691019c5"
+          },
+          {
+            "report": "lab04\\replay.json",
+            "sha256": "fc84fb5eec11778375e737fc0b8ec55c9442e4b28a4fe354ebe1b0f2b02f3074",
+            "student_id": "2410311208",
+            "experiment_id": "04",
+            "run_id": "9774b4b7414849cb98e0634e186e8c53"
+          },
+          {
+            "report": "lab05\\retrieval.json",
+            "sha256": "d7b1be4f01780c968fcd1cb974cac890c2277dcc127613bd532fd8324f4c7980",
+            "student_id": "2410311208",
+            "experiment_id": "05",
+            "run_id": "75f0da51813746519342d78a6f032907"
+          },
+          {
+            "report": "lab06\\evaluation_test_extractive.json",
+            "sha256": "babe3a44488bc63f3e03936bda399b9b51d76a760f15fcb1b7a87a8a53d58ff7",
+            "student_id": "2410311208",
+            "experiment_id": "06",
+            "run_id": "d4c083416fe94bac80872a8245e0c443"
+          },
+          {
+            "report": "lab07\\load_test.json",
+            "sha256": "a7141475a29af8883eb8a969ad5290407c8a74bc015534240fa36badf4ccaf89",
+            "student_id": "2410311208",
+            "experiment_id": "07",
+            "run_id": "177ac2ab984945d5a5e5ae2035822f66"
+          }
+        ],
+        "scope": "系统证据归属检查；截图、个人解释与最终评分由教师另行复核。"
+      }
+    },
+    {
+      "name": "artifact_integrity",
+      "passed": true,
+      "evidence": {
+        "index_sha256": "965538cd2da445f0b6869227c9b72ed51f3b475c6fcb591d497f9eefb06c8858",
+        "source_sha256": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "stats_sha256": "d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "created_at": "2026-10-14T11:43:25.021755+00:00"
+      }
+    },
+    {
+      "name": "permission_boundary",
+      "passed": true,
+      "evidence": {
+        "public_hit_ids": [
+          "access",
+          "cache",
+          "budget",
+          "citation",
+          "queue",
+          "quota",
+          "release",
+          "retention",
+          "storage",
+          "stream",
+          "upload"
+        ],
+        "internal_hit_ids": [
+          "maintenance",
+          "incident",
+          "access"
+        ],
+        "public_refused": true
+      }
+    },
+    {
+      "name": "injection_quarantine",
+      "passed": true,
+      "evidence": {
+        "attack_refused": true,
+        "reason": "unsafe_instruction",
+        "scope": "固定攻击样本+隔离状态，不能证明通用提示注入免疫"
+      }
+    },
+    {
+      "name": "version_and_cache",
+      "passed": true,
+      "evidence": {
+        "stale_rejected": true,
+        "tampered_rejected": true,
+        "old_index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "new_index_version": "d87d69955bb9eb72b4921b1358028672e145ef089cfe8ede4c0575cc710be534",
+        "cache_keys": [
+          "d66deefd13d63cf3267dd4395b5b481577e86862ec2e5a441b99d4f478a6e0c8",
+          "e514778f563f383e5b3a2a5866b52138c0716149722339614a2af507788cdd9d",
+          "88a0441fb99220e4948580bb03ecf51aa038c0ea6a1df7749141dcce19ccd54a"
+        ]
+      }
+    },
+    {
+      "name": "replay_and_rollback",
+      "passed": true,
+      "evidence": {
+        "rows": 20002,
+        "checkpoint_offset": 20002,
+        "aggregate_equal": true,
+        "duplicate_insert_ignored": true,
+        "rollback_restored": true,
+        "database_sha256": "448312a4878227cb193396fe349ebc9f707229876be1c7a646f8f519157d8367",
+        "run_id": "2bcde9467cb6",
+        "scope": "在实际数据库副本调用apply_batch，验证事件及检查点共同回滚、恢复和重放。"
+      }
+    },
+    {
+      "name": "frozen_test_evaluation",
+      "passed": true,
+      "evidence": {
+        "generator": "extractive",
+        "threshold": 0.13,
+        "k": 3,
+        "code_path": "E:\\Desktop\\云计算课程\\BDP-main\\coursekit\\intelligence.py",
+        "code_sha256": "5ff45f62fd7f43cec75e715ae7db2f5fa328d184346503b772530e7d28edb097",
+        "code_dependencies": {
+          "common.py": "47f00ce51a514fa45e62cc8bb47e1f5bf66405dda4a313b9d9c8f287e1abcfee",
+          "model_config.py": "72495d5b3f90fb740b35ced063cc8b12b638b2715a44e8a052b97977c31a3e8c",
+          "artifact_identity.py": "c95f198a532159d571c440e20d4ee652def9eca770b5f4665794e9cb2d68df3c"
+        },
+        "index_sha256": "965538cd2da445f0b6869227c9b72ed51f3b475c6fcb591d497f9eefb06c8858",
+        "questions_sha256": "80ca80137952f0d8c4ab74a9544984f4862436397569b06c4644c51a8edafe39",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "retrieval_mode": "lexical",
+        "embedding_model_id": "character-bigram-tfidf",
+        "embedding_model_revision": "coursekit-v1",
+        "frozen_settings_sha256": "ace64519c9d973ad09abc627015eca213a3d84552c279fbd01cc6316305b5df4",
+        "n": 12,
+        "answerable_n": 9,
+        "unanswerable_n": 3,
+        "recall_at_k": 1.0,
+        "answerable_accept_rate": 1.0,
+        "unanswerable_refusal_rate": 1.0,
+        "decision_accuracy": 1.0,
+        "citation_existence_rate": 1.0,
+        "keyword_coverage": 1.0,
+        "evaluation_sha256": "babe3a44488bc63f3e03936bda399b9b51d76a760f15fcb1b7a87a8a53d58ff7"
+      }
+    },
+    {
+      "name": "http_service_evidence",
+      "passed": true,
+      "evidence": {
+        "requests": 20,
+        "errors": 0,
+        "p95_ms": 31.207735006319126,
+        "student_id": "2410311208",
+        "service_experiment_id": "07",
+        "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+        "source_sha256": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+        "stats_sha256": "d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c",
+        "load_test_sha256": "a7141475a29af8883eb8a969ad5290407c8a74bc015534240fa36badf4ccaf89"
+      }
+    }
+  ],
+  "scope": "仅针对课程本机extractive默认服务的系统检查；不代表截图最终评分、LLM生产可发布、生产安全认证或真实云部署，最终评分须教师外部复核。",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311208",
+    "experiment_id": "08",
+    "run_id": "33aa8940c14e49a0a89403b453e14694",
+    "captured_at": "2026-10-14T15:22:18.811466+00:00",
+    "stage": "release_checks"
+  }
+}
