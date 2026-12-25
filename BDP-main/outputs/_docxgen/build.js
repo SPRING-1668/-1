@@ -152,6 +152,22 @@ const CONF = {
       "发布门控运行证据 2（页面原生显示学号、实验号与 run_id）",
       "发布门控运行证据 3（页面原生显示学号、实验号与 run_id）"
     ]
+  },
+  lab99: {
+    id: "99", name: "lab99",
+    out: "99. 云服务用量看板与重发去重.docx",
+    md: "outputs/_docxgen/src/lab99.md",
+    base: "e:\\Desktop\\云计算课程\\BDP-99\\提交\\课程大作业99_2410311208_李天乐",
+    cover: Object.assign(cover("课程大作业99　云服务用量看板与重发去重"),
+      { date: "2026 年 12 月 23 日" }),
+    captions: [
+      "身份登记（start）：学号 2410311208、项目号 99 与 run_id 同屏",
+      "生成样例日志（generate）：20000 条基准事件 + 100 条原样重发",
+      "批处理基准（batch-reference）：三服务去重与不去重用量对照",
+      "去重与不去重对照（naive-vs-dedup）：虚增 100 请求 / 96861 tokens，与基准逐项一致",
+      "中断恢复（recovery）：第 8000 条注入故障、续跑与重放三段记录",
+      "查询接口代价（http-query）：全量重扫 132.3 ms 与接口 p95 25.63 ms"
+    ]
   }
 };
 
@@ -421,29 +437,31 @@ function caption(text) {
 // 截图来源：realShots 的实验优先取 evidence/屏幕截图*.png（按文件名时间排序，即取图时间顺序）；
 // 其余以 submission-manifest.json 登记的 screenshots 为准，避免把未登记图片混入
 function manifestImages(name, cfg) {
-  const evid = path.join(ROOT, "submissions", name, "evidence");
+  const dir = cfg.base || path.join(ROOT, "submissions", name);
+  const evid = path.join(dir, "evidence");
   if (cfg.realShots && fs.existsSync(evid)) {
     const real = fs.readdirSync(evid)
       .filter((f) => f.toLowerCase().endsWith(".png") && f.startsWith("屏幕截图"))
       .sort((a, b) => a.localeCompare(b, "zh"));
     if (real.length) return real.map((f) => path.join(evid, f));
   }
-  const mf = path.join(ROOT, "submissions", name, "submission-manifest.json");
+  const mf = path.join(dir, "submission-manifest.json");
   if (!fs.existsSync(mf)) return [];
   const data = JSON.parse(fs.readFileSync(mf, "utf8"));
   return (data.screenshots || [])
     .map((s) => s.file)
     .filter((f) => f.toLowerCase().endsWith(".png"))
-    .map((f) => path.join(ROOT, "submissions", name, f))
+    .map((f) => path.join(dir, f))
     .filter((p) => fs.existsSync(p));
 }
 
 function imageBlock(name, cfg) {
   const files = manifestImages(name, cfg);
   if (!files.length) return [];
-  const nodes = [heading(2, "证据截图（原生学号、实验号与真实结果同屏）")];
+  const label = cfg.id === "99" ? "项目号" : "实验号";
+  const nodes = [heading(2, "证据截图（原生学号、" + label + "与真实结果同屏）")];
   nodes.push(para("下列截图按运行（取图）时间顺序排列，页面顶部原生显示学号 "
-    + cfg.cover.studentId + "、实验号 " + cfg.id + " 与 run_id，未做任何后期叠字；"
+    + cfg.cover.studentId + "、" + label + " " + cfg.id + " 与 run_id，未做任何后期叠字；"
     + "逐张清单见本章证据索引表。"));
   files.forEach((f, idx) => {
     nodes.push(imageParagraph(f, 600));
